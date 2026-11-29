@@ -34,43 +34,61 @@ TwinScript uses the following data, fonts and libraries. Thank you to everyone w
 | [Hanzi Writer](https://hanziwriter.org) | Stroke-order animation and writing practice | MIT |
 | [VoxHakka](https://voxhakka.github.io) (FormoSpeech) | Experimental Hakka voice, generated in advance from TwinScript's readings (optional, when available); with [FormoG2P](https://github.com/FormoSpeech/FormoG2P) (Apache 2.0) | CC BY-NC 4.0 (non-commercial) |
 | [Jigmo](https://kamichikoichi.github.io/jigmo/) and [Plangothic](https://github.com/Fitzgerald-Porthmouth-Koenigsegg/Plangothic_Project) | Fonts for rare characters (optional install) | CC0 · SIL Open Font License 1.1 |
-| [Google Fonts](https://github.com/google/fonts) | The 29 Chinese fonts in Settings › Fonts (listed below), for TwinScript and, if you choose, every app on your Mac (optional download) | SIL Open Font License 1.1 |
+| Fonts in Settings › Fonts: [Google Fonts](https://github.com/google/fonts), [Ministry of Education](https://language.moe.gov.tw), [全字庫](https://www.cns11643.gov.tw) and type designers on GitHub | The 47 Chinese fonts listed below, for TwinScript and, if you choose, every app on your Mac (optional download) | SIL OFL 1.1 · CC BY-ND 3.0 TW · Open Government Data License · IPA Font License |
 
 **Fonts in Settings › Fonts**
 
-Each is downloaded only when you choose Get, from this repository's [Fonts](https://github.com/eabrodie74/TwinScript/releases/tag/fonts) release, which holds the font files unchanged from [Google Fonts](https://github.com/google/fonts) with each family's license (OFL.txt). All are under the SIL Open Font License 1.1, which lets you use them freely, in TwinScript or any other app.
+Each is downloaded only when you choose Get, from this repository's [Fonts](https://github.com/eabrodie74/TwinScript/releases/tag/fonts) release, which holds the font files unchanged from their makers — [Google Fonts](https://github.com/google/fonts), Taiwan's Ministry of Education, the [全字庫 CNS11643](https://www.cns11643.gov.tw) project and the designers' own repositories — each with its license. Fonts without a live preview have a picture of a sample line, drawn from the font. All are free to use, in TwinScript or any other app.
 
-| Font | Designed by | Script · style |
-|---|---|---|
-| [Noto Sans TC](https://fonts.google.com/specimen/Noto+Sans+TC) | Google · Adobe | Traditional · Sans |
-| [Noto Serif TC](https://fonts.google.com/specimen/Noto+Serif+TC) | Google · Adobe | Traditional · Serif |
-| [Noto Sans HK](https://fonts.google.com/specimen/Noto+Sans+HK) | Google · Adobe | Hong Kong · Sans |
-| [Noto Serif HK](https://fonts.google.com/specimen/Noto+Serif+HK) | Google · Adobe | Hong Kong · Serif |
-| [Noto Sans SC](https://fonts.google.com/specimen/Noto+Sans+SC) | Google · Adobe | Simplified · Sans |
-| [Noto Serif SC](https://fonts.google.com/specimen/Noto+Serif+SC) | Google · Adobe | Simplified · Serif |
-| [LXGW WenKai TC](https://fonts.google.com/specimen/LXGW+WenKai+TC) | LXGW | Traditional · Kai |
-| [LXGW WenKai Mono TC](https://fonts.google.com/specimen/LXGW+WenKai+Mono+TC) | LXGW | Traditional · Monospace |
-| [Chiron Hei HK](https://fonts.google.com/specimen/Chiron+Hei+HK) | Tamcy | Hong Kong · Sans |
-| [Chiron Sung HK](https://fonts.google.com/specimen/Chiron+Sung+HK) | Tamcy | Hong Kong · Serif |
-| [Chiron GoRound TC](https://fonts.google.com/specimen/Chiron+GoRound+TC) | Tamcy | Traditional · Rounded |
-| [Huninn](https://fonts.google.com/specimen/Huninn) | justfont | Traditional · Rounded |
-| [Iansui](https://fonts.google.com/specimen/Iansui) | But Ko | Traditional · Handwriting |
-| [Cactus Classical Serif](https://fonts.google.com/specimen/Cactus+Classical+Serif) | Henry Chan · Tian Haidong · Moonlit Owen | Traditional · Serif |
-| [Chocolate Classical Sans](https://fonts.google.com/specimen/Chocolate+Classical+Sans) | Moonlit Owen | Traditional · Sans |
-| [UoqMunThenKhung](https://fonts.google.com/specimen/UoqMunThenKhung) | Moonlit Owen | Traditional · Serif |
-| [LXGW Marker Gothic](https://fonts.google.com/specimen/LXGW+Marker+Gothic) | LXGW | Traditional · Display |
-| [WDXL Lubrifont TC](https://fonts.google.com/specimen/WDXL+Lubrifont+TC) | NightFurySL2001 | Traditional · Display |
-| [WDXL Lubrifont SC](https://fonts.google.com/specimen/WDXL+Lubrifont+SC) | NightFurySL2001 | Simplified · Display |
-| [Bpmf Zihi Kai Std](https://fonts.google.com/specimen/Bpmf+Zihi+Kai+Std) | But Ko | Traditional · Zhuyin |
-| [Bpmf Huninn](https://fonts.google.com/specimen/Bpmf+Huninn) | But Ko · justfont | Traditional · Zhuyin |
-| [Bpmf Iansui](https://fonts.google.com/specimen/Bpmf+Iansui) | But Ko | Traditional · Zhuyin |
-| [Ma Shan Zheng](https://fonts.google.com/specimen/Ma+Shan+Zheng) | Ma ShanZheng | Simplified · Handwriting |
-| [Zhi Mang Xing](https://fonts.google.com/specimen/Zhi+Mang+Xing) | Wei Zhimang | Simplified · Handwriting |
-| [Liu Jian Mao Cao](https://fonts.google.com/specimen/Liu+Jian+Mao+Cao) | Liu Zhengjiang | Simplified · Handwriting |
-| [Long Cang](https://fonts.google.com/specimen/Long+Cang) | Chen Xiaomin | Simplified · Handwriting |
-| [ZCOOL XiaoWei](https://fonts.google.com/specimen/ZCOOL+XiaoWei) | Li Dawei | Simplified · Display |
-| [ZCOOL QingKe HuangYou](https://fonts.google.com/specimen/ZCOOL+QingKe+HuangYou) | Zheng Qingke | Simplified · Display |
-| [ZCOOL KuaiLe](https://fonts.google.com/specimen/ZCOOL+KuaiLe) | Liu Bingke · Yang Kang · Wu Shaojie | Simplified · Display |
+| Font | Designed by | Script · style | License |
+|---|---|---|---|
+| [Noto Sans TC](https://fonts.google.com/specimen/Noto+Sans+TC) | Google · Adobe | Traditional · Sans | SIL OFL 1.1 |
+| [Noto Serif TC](https://fonts.google.com/specimen/Noto+Serif+TC) | Google · Adobe | Traditional · Serif | SIL OFL 1.1 |
+| [Noto Sans HK](https://fonts.google.com/specimen/Noto+Sans+HK) | Google · Adobe | Hong Kong · Sans | SIL OFL 1.1 |
+| [Noto Serif HK](https://fonts.google.com/specimen/Noto+Serif+HK) | Google · Adobe | Hong Kong · Serif | SIL OFL 1.1 |
+| [Noto Sans SC](https://fonts.google.com/specimen/Noto+Sans+SC) | Google · Adobe | Simplified · Sans | SIL OFL 1.1 |
+| [Noto Serif SC](https://fonts.google.com/specimen/Noto+Serif+SC) | Google · Adobe | Simplified · Serif | SIL OFL 1.1 |
+| [LXGW WenKai TC](https://fonts.google.com/specimen/LXGW+WenKai+TC) | LXGW | Traditional · Kai | SIL OFL 1.1 |
+| [LXGW WenKai Mono TC](https://fonts.google.com/specimen/LXGW+WenKai+Mono+TC) | LXGW | Traditional · Monospace | SIL OFL 1.1 |
+| [Chiron Hei HK](https://fonts.google.com/specimen/Chiron+Hei+HK) | Tamcy | Hong Kong · Sans | SIL OFL 1.1 |
+| [Chiron Sung HK](https://fonts.google.com/specimen/Chiron+Sung+HK) | Tamcy | Hong Kong · Serif | SIL OFL 1.1 |
+| [Chiron GoRound TC](https://fonts.google.com/specimen/Chiron+GoRound+TC) | Tamcy | Traditional · Rounded | SIL OFL 1.1 |
+| [Huninn](https://fonts.google.com/specimen/Huninn) | justfont | Traditional · Rounded | SIL OFL 1.1 |
+| [Iansui](https://fonts.google.com/specimen/Iansui) | But Ko | Traditional · Handwriting | SIL OFL 1.1 |
+| [Cactus Classical Serif](https://fonts.google.com/specimen/Cactus+Classical+Serif) | Henry Chan · Tian Haidong · Moonlit Owen | Traditional · Serif | SIL OFL 1.1 |
+| [Chocolate Classical Sans](https://fonts.google.com/specimen/Chocolate+Classical+Sans) | Moonlit Owen | Traditional · Sans | SIL OFL 1.1 |
+| [UoqMunThenKhung](https://fonts.google.com/specimen/UoqMunThenKhung) | Moonlit Owen | Traditional · Serif | SIL OFL 1.1 |
+| [LXGW Marker Gothic](https://fonts.google.com/specimen/LXGW+Marker+Gothic) | LXGW | Traditional · Display | SIL OFL 1.1 |
+| [WDXL Lubrifont TC](https://fonts.google.com/specimen/WDXL+Lubrifont+TC) | NightFurySL2001 | Traditional · Display | SIL OFL 1.1 |
+| [WDXL Lubrifont SC](https://fonts.google.com/specimen/WDXL+Lubrifont+SC) | NightFurySL2001 | Simplified · Display | SIL OFL 1.1 |
+| [Bpmf Zihi Kai Std](https://fonts.google.com/specimen/Bpmf+Zihi+Kai+Std) | But Ko | Traditional · Zhuyin | SIL OFL 1.1 |
+| [Bpmf Huninn](https://fonts.google.com/specimen/Bpmf+Huninn) | But Ko · justfont | Traditional · Zhuyin | SIL OFL 1.1 |
+| [Bpmf Iansui](https://fonts.google.com/specimen/Bpmf+Iansui) | But Ko | Traditional · Zhuyin | SIL OFL 1.1 |
+| [Ma Shan Zheng](https://fonts.google.com/specimen/Ma+Shan+Zheng) | Ma ShanZheng | Simplified · Handwriting | SIL OFL 1.1 |
+| [Zhi Mang Xing](https://fonts.google.com/specimen/Zhi+Mang+Xing) | Wei Zhimang | Simplified · Handwriting | SIL OFL 1.1 |
+| [Liu Jian Mao Cao](https://fonts.google.com/specimen/Liu+Jian+Mao+Cao) | Liu Zhengjiang | Simplified · Handwriting | SIL OFL 1.1 |
+| [Long Cang](https://fonts.google.com/specimen/Long+Cang) | Chen Xiaomin | Simplified · Handwriting | SIL OFL 1.1 |
+| [ZCOOL XiaoWei](https://fonts.google.com/specimen/ZCOOL+XiaoWei) | Li Dawei | Simplified · Display | SIL OFL 1.1 |
+| [ZCOOL QingKe HuangYou](https://fonts.google.com/specimen/ZCOOL+QingKe+HuangYou) | Zheng Qingke | Simplified · Display | SIL OFL 1.1 |
+| [ZCOOL KuaiLe](https://fonts.google.com/specimen/ZCOOL+KuaiLe) | Liu Bingke · Yang Kang · Wu Shaojie | Simplified · Display | SIL OFL 1.1 |
+| [教育部標準楷書](https://language.moe.gov.tw) | Ministry of Education | Traditional · Kai | CC BY-ND 3.0 TW (unchanged; © 中華民國教育部) |
+| [全字庫正楷體 TW-Kai](https://www.cns11643.gov.tw) | National Development Council | Traditional · Kai | Open Government Data License 1.0 or SIL OFL 1.1 |
+| [全字庫正宋體 TW-Sung](https://www.cns11643.gov.tw) | National Development Council | Traditional · Serif | Open Government Data License 1.0 or SIL OFL 1.1 |
+| [源泉圓體 GenSen Rounded](https://fonts.google.com/specimen/源泉圓體+GenSen+Rounded) | ButTaiwan | Traditional · Rounded | SIL OFL 1.1 |
+| [源雲明體 GenWan Min](https://fonts.google.com/specimen/源雲明體+GenWan+Min) | ButTaiwan | Traditional · Serif | SIL OFL 1.1 |
+| [源流明體 GenRyu Min](https://fonts.google.com/specimen/源流明體+GenRyu+Min) | ButTaiwan | Traditional · Serif | SIL OFL 1.1 |
+| [源石黑體 GenSeki Gothic](https://fonts.google.com/specimen/源石黑體+GenSeki+Gothic) | ButTaiwan | Traditional · Sans | SIL OFL 1.1 |
+| [一點明體 I.Ming](https://github.com/ichitenfont/I.Ming) | I.Font Project | Traditional · Serif | IPA Font License 1.0 |
+| [原俠正楷 Guan Kiap Tsing Khai](https://github.com/tonyhuan/GuanKiapTsingKhai) | Tony Huang | Traditional · Kai | SIL OFL 1.1 |
+| [內海字體 Naikai](https://github.com/max32002/naikaifont) | Max · Nozomi Seto | Traditional · Handwriting | SIL OFL 1.1 |
+| [清松手寫體 Jason Handwriting](https://fonts.google.com/specimen/清松手寫體+Jason+Handwriting) | Jason · Max | Traditional · Handwriting | SIL OFL 1.1 |
+| [更紗黑體 Sarasa Mono TC](https://github.com/be5invis/Sarasa-Gothic) | Belleve Invis | Traditional · Monospace | SIL OFL 1.1 |
+| [霞鹜文楷 LXGW WenKai](https://github.com/lxgw/LxgwWenKai) | LXGW | Simplified · Kai | SIL OFL 1.1 |
+| [霞鹜新致宋 LXGW Neo ZhiSong](https://github.com/lxgw/LxgwNeoZhiSong) | LXGW | Simplified · Serif | IPA Font License 1.0 |
+| [霞鹜新晰黑 LXGW Neo XiHei](https://github.com/lxgw/LxgwNeoXiHei) | LXGW | Simplified · Sans | IPA Font License 1.0 |
+| [未来荧黑 Glow Sans SC](https://fonts.google.com/specimen/未来荧黑+Glow+Sans+SC) | Project Welai | Simplified · Sans | SIL OFL 1.1 |
+| [得意黑 Smiley Sans](https://github.com/atelier-anchor/smiley-sans) | atelierAnchor | Simplified · Display | SIL OFL 1.1 |
+| [寒蝉半圆体 ChillRound M](https://github.com/Warren2060/ChillRound) | ChillType | Simplified · Rounded | SIL OFL 1.1 |
 
 **Notes**
 
