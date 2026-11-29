@@ -34,11 +34,48 @@ TwinScript uses the following data, fonts and libraries. Thank you to everyone w
 | [Hanzi Writer](https://hanziwriter.org) | Stroke-order animation and writing practice | MIT |
 | [VoxHakka](https://voxhakka.github.io) (FormoSpeech) | Experimental Hakka voice, generated in advance from TwinScript's readings (optional, when available); with [FormoG2P](https://github.com/FormoSpeech/FormoG2P) (Apache 2.0) | CC BY-NC 4.0 (non-commercial) |
 | [Jigmo](https://kamichikoichi.github.io/jigmo/) and [Plangothic](https://github.com/Fitzgerald-Porthmouth-Koenigsegg/Plangothic_Project) | Fonts for rare characters (optional install) | CC0 · SIL Open Font License 1.1 |
+| [Google Fonts](https://github.com/google/fonts) | The 29 Chinese fonts in Settings › Fonts (listed below), for TwinScript and, if you choose, every app on your Mac (optional download) | SIL Open Font License 1.1 |
+
+**Fonts in Settings › Fonts**
+
+Each is downloaded only when you choose Get, from this repository's [Fonts](https://github.com/eabrodie74/TwinScript/releases/tag/fonts) release, which holds the font files unchanged from [Google Fonts](https://github.com/google/fonts) with each family's license (OFL.txt). All are under the SIL Open Font License 1.1, which lets you use them freely, in TwinScript or any other app.
+
+| Font | Designed by | Script · style |
+|---|---|---|
+| [Noto Sans TC](https://fonts.google.com/specimen/Noto+Sans+TC) | Google · Adobe | Traditional · Sans |
+| [Noto Serif TC](https://fonts.google.com/specimen/Noto+Serif+TC) | Google · Adobe | Traditional · Serif |
+| [Noto Sans HK](https://fonts.google.com/specimen/Noto+Sans+HK) | Google · Adobe | Hong Kong · Sans |
+| [Noto Serif HK](https://fonts.google.com/specimen/Noto+Serif+HK) | Google · Adobe | Hong Kong · Serif |
+| [Noto Sans SC](https://fonts.google.com/specimen/Noto+Sans+SC) | Google · Adobe | Simplified · Sans |
+| [Noto Serif SC](https://fonts.google.com/specimen/Noto+Serif+SC) | Google · Adobe | Simplified · Serif |
+| [LXGW WenKai TC](https://fonts.google.com/specimen/LXGW+WenKai+TC) | LXGW | Traditional · Kai |
+| [LXGW WenKai Mono TC](https://fonts.google.com/specimen/LXGW+WenKai+Mono+TC) | LXGW | Traditional · Monospace |
+| [Chiron Hei HK](https://fonts.google.com/specimen/Chiron+Hei+HK) | Tamcy | Hong Kong · Sans |
+| [Chiron Sung HK](https://fonts.google.com/specimen/Chiron+Sung+HK) | Tamcy | Hong Kong · Serif |
+| [Chiron GoRound TC](https://fonts.google.com/specimen/Chiron+GoRound+TC) | Tamcy | Traditional · Rounded |
+| [Huninn](https://fonts.google.com/specimen/Huninn) | justfont | Traditional · Rounded |
+| [Iansui](https://fonts.google.com/specimen/Iansui) | But Ko | Traditional · Handwriting |
+| [Cactus Classical Serif](https://fonts.google.com/specimen/Cactus+Classical+Serif) | Henry Chan · Tian Haidong · Moonlit Owen | Traditional · Serif |
+| [Chocolate Classical Sans](https://fonts.google.com/specimen/Chocolate+Classical+Sans) | Moonlit Owen | Traditional · Sans |
+| [UoqMunThenKhung](https://fonts.google.com/specimen/UoqMunThenKhung) | Moonlit Owen | Traditional · Serif |
+| [LXGW Marker Gothic](https://fonts.google.com/specimen/LXGW+Marker+Gothic) | LXGW | Traditional · Display |
+| [WDXL Lubrifont TC](https://fonts.google.com/specimen/WDXL+Lubrifont+TC) | NightFurySL2001 | Traditional · Display |
+| [WDXL Lubrifont SC](https://fonts.google.com/specimen/WDXL+Lubrifont+SC) | NightFurySL2001 | Simplified · Display |
+| [Bpmf Zihi Kai Std](https://fonts.google.com/specimen/Bpmf+Zihi+Kai+Std) | But Ko | Traditional · Zhuyin |
+| [Bpmf Huninn](https://fonts.google.com/specimen/Bpmf+Huninn) | But Ko · justfont | Traditional · Zhuyin |
+| [Bpmf Iansui](https://fonts.google.com/specimen/Bpmf+Iansui) | But Ko | Traditional · Zhuyin |
+| [Ma Shan Zheng](https://fonts.google.com/specimen/Ma+Shan+Zheng) | Ma ShanZheng | Simplified · Handwriting |
+| [Zhi Mang Xing](https://fonts.google.com/specimen/Zhi+Mang+Xing) | Wei Zhimang | Simplified · Handwriting |
+| [Liu Jian Mao Cao](https://fonts.google.com/specimen/Liu+Jian+Mao+Cao) | Liu Zhengjiang | Simplified · Handwriting |
+| [Long Cang](https://fonts.google.com/specimen/Long+Cang) | Chen Xiaomin | Simplified · Handwriting |
+| [ZCOOL XiaoWei](https://fonts.google.com/specimen/ZCOOL+XiaoWei) | Li Dawei | Simplified · Display |
+| [ZCOOL QingKe HuangYou](https://fonts.google.com/specimen/ZCOOL+QingKe+HuangYou) | Zheng Qingke | Simplified · Display |
+| [ZCOOL KuaiLe](https://fonts.google.com/specimen/ZCOOL+KuaiLe) | Liu Bingke · Yang Kang · Wu Shaojie | Simplified · Display |
 
 **Notes**
 
 - **Bundled with the app:** OpenCC, jieba, CC-CEDICT, Unihan, rime-cantonese, ChhoeTaigi, the Hakka Sixian dictionary, Wikipedia's regional term lists, Common Voice and Hanzi Writer, as compiled data.
-- **Downloaded only when you choose to** (the Dictionary's Download button, or Settings › Plugins): Wiktionary, NAER terms, the Ministry of Education dictionaries, CC-Canto, Wikipedia names, learner word lists, Tatoeba sentences, Make Me a Hanzi and HanziLookup, and the fonts. They come ready to use from this repository's [Dictionary data](https://github.com/eabrodie74/TwinScript/releases/tag/data) release, compiled from those sources unchanged in content, and each keeps its own license. **Check for Updates** can rebuild them from the sources themselves. HanziLookup (GPL 3) runs as a separate script inside the Dictionary page, with its license beside it.
+- **Downloaded only when you choose to** (the Dictionary's Download button, Settings › Plugins or Settings › Fonts): Wiktionary, NAER terms, the Ministry of Education dictionaries, CC-Canto, Wikipedia names, learner word lists, Tatoeba sentences, Make Me a Hanzi and HanziLookup, and the fonts for rare characters. They come ready to use from this repository's [Dictionary data](https://github.com/eabrodie74/TwinScript/releases/tag/data) release, compiled from those sources unchanged in content, and each keeps its own license. **Check for Updates** can rebuild them from the sources themselves. HanziLookup (GPL 3) runs as a separate script inside the Dictionary page, with its license beside it.
 - **甘字典 (Kam Jitian)** readings, used for single Taiwanese characters, are CC BY-NC-SA 3.0 TW: non-commercial use only.
 - **Ministry of Education** dictionary content (CC BY-ND 3.0 TW) is shown as published, without changes.
 - **Share-alike sources** (CC-CEDICT, Wiktionary, Wikipedia, CC-Canto): TwinScript's derived dictionary files are available under the same licenses.
