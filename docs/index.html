@@ -22,7 +22,7 @@
 * { box-sizing: border-box; }
 body { margin: 0; background: var(--bg); color: var(--ink); font: 17px/1.55 -apple-system, BlinkMacSystemFont, "PingFang TC", "Helvetica Neue", sans-serif; -webkit-font-smoothing: antialiased; }
 .wrap { max-width: 1080px; margin: 0 auto; padding: 0 20px; }
-header { text-align: center; padding: 72px 0 40px; }
+header.wrap { text-align: center; padding: 72px 20px 40px; }
 header img.icon { width: 148px; height: 148px; }
 h1 { font-size: 52px; letter-spacing: -.02em; margin: 14px 0 6px; }
 .lead { color: var(--sub); font-size: 19px; max-width: 680px; margin: 14px auto 28px; }
@@ -45,7 +45,7 @@ h2 { font-size: 32px; letter-spacing: -.01em; margin: 0 0 8px; text-align: cente
 .steps li::before { content: counter(s); position: absolute; left: 20px; top: 15px; width: 28px; height: 28px; border-radius: 50%; background: #0071e3; color: #fff; font-weight: 700; text-align: center; line-height: 28px; font-size: 14px; }
 footer { color: var(--sub); font-size: 13px; text-align: center; padding: 56px 0 40px; }
 footer a, .sub a { color: inherit; }
-@media (max-width: 720px) { h1 { font-size: 40px; } .two { grid-template-columns: 1fr; } header { padding-top: 48px; } }
+@media (max-width: 720px) { h1 { font-size: 40px; } .two { grid-template-columns: 1fr; } header.wrap { padding-top: 48px; } }
 </style>
 </head>
 <body>
