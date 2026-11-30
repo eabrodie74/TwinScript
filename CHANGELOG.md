@@ -1,5 +1,18 @@
 # Changelog
 
+## 1.4.7 (November 2026)
+
+- **120 more Chinese fonts** in Settings › Fonts, 167 in all, each free to use in TwinScript or any app on your Mac, with its license:
+  - **Taiwan:** 源樣黑體 and 源樣明體, 台北黑體, LINE Seed TW, the 獅尾 fonts, 霞鶩晰黑 and 霞鶩緻宋, the Ministry of Education's standard Song (標準宋體).
+  - **Hong Kong forms:** 自由香港楷書, 芫茜雅楷 and 香港民間字集.
+  - **Simplified:** 霞鹜臻楷, 975圆体, the 寒蝉 and 演示 fonts, 抖音美好体 and more.
+  - **Calligraphy:** the Ministry of Education's clerical script (標準隸書), small seal script (崇羲篆體) from Academia Sinica, Ming court kai (館閣楷) and brush fonts.
+  - **Old print:** Ming woodblock (齊伋體), carved and movable-type Song, and inherited-form fonts (尚古, 華英明朝).
+  - **Pixel fonts**, and fonts with nearly every Unicode character for rare ones.
+  - New filters: **Calligraphy**, **Pixel** and **Readings**, and a source filter for fonts from their makers' own sites.
+- **Update All** on the Plugins page whenever plugin updates are waiting.
+- Downloads in progress on the Plugins page read **↓ 1/2** instead of a sentence.
+
 ## 1.4.6 (November 2026)
 
 - **A new Home.** One box for anything you type, paste or drop: Chinese shows in both scripts with its readings and words, an English word is looked up, a sentence is translated. Each one is kept as a **chat** in the sidebar, with its own settings (romanization, region, tones); pin chats, or gather them into **projects**. A panel at the right shows today's reviews and your week, quick settings, and folders being watched. Settings › Appearance › Style still offers Today and Classic.

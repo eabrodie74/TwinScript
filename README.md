@@ -74,14 +74,14 @@ TwinScript converts Chinese between Traditional and Simplified, and writes it in
 - **Clipboard:** keyboard shortcuts, or convert everything you copy automatically.
 - **Watch folders:** new files that land in a folder are converted on their own.
 - **Sync between your Macs:** your Study List, notes, bookmarks and word lists, through iCloud Drive or a folder you choose (Settings › General).
-- **47 Chinese fonts to download** (Settings › Fonts), each with its licence, for every app on your Mac.
+- **167 Chinese fonts to download** (Settings › Fonts): sans and serif, kai, calligraphy and seal script, old print, Hong Kong forms and pixel fonts, each with its licence, for every app on your Mac.
 - **Interface in English, 繁體中文 or 简体中文** (Settings › General).
 
 <img src="docs/images/study-page-traditional.png" alt="Study List, with the interface in Traditional Chinese">
 
 ## Install
 
-1. Download **TwinScript-1.4.6.pkg** from the [latest release](https://github.com/eabrodie74/TwinScript/releases/latest).
+1. Download **TwinScript-1.4.7.pkg** from the [latest release](https://github.com/eabrodie74/TwinScript/releases/latest).
 2. Open it and follow the installer. It's signed and notarized by Apple, so macOS opens it without warnings.
    - Under **Customize** you can untick **Fonts for rare characters**: Jigmo and Plangothic, about 100 MB, installed into `/Library/Fonts` so every app on your Mac can show characters macOS has no font for. TwinScript itself works without them.
 3. Open **TwinScript** from Applications. A short welcome tour shows the main features. You can open it again any time from **Help › Welcome Tour**.
