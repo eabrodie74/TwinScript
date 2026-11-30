@@ -34,11 +34,11 @@ TwinScript uses the following data, fonts and libraries. Thank you to everyone w
 | [Hanzi Writer](https://hanziwriter.org) | Stroke-order animation and writing practice | MIT |
 | [VoxHakka](https://voxhakka.github.io) (FormoSpeech) | Experimental Hakka voice, generated in advance from TwinScript's readings (optional, when available); with [FormoG2P](https://github.com/FormoSpeech/FormoG2P) (Apache 2.0) | CC BY-NC 4.0 (non-commercial) |
 | [Jigmo](https://kamichikoichi.github.io/jigmo/) and [Plangothic](https://github.com/Fitzgerald-Porthmouth-Koenigsegg/Plangothic_Project) | Fonts for rare characters (optional install) | CC0 · SIL Open Font License 1.1 |
-| Fonts in Settings › Fonts: [Google Fonts](https://github.com/google/fonts), [Ministry of Education](https://language.moe.gov.tw), [全字庫](https://www.cns11643.gov.tw) and type designers on GitHub | The 47 Chinese fonts listed below, for TwinScript and, if you choose, every app on your Mac (optional download) | SIL OFL 1.1 · CC BY-ND 3.0 TW · Open Government Data License · IPA Font License |
+| Fonts in Settings › Fonts: [Google Fonts](https://github.com/google/fonts), [Ministry of Education](https://language.moe.gov.tw), [全字庫](https://www.cns11643.gov.tw), Academia Sinica, type designers on GitHub and their own sites | The 167 Chinese fonts listed below, for TwinScript and, if you choose, every app on your Mac (optional download) | SIL OFL 1.1 · CC BY-ND 3.0 TW · CC BY 4.0 · Open Government Data License · IPA Font License · Arphic Public License · GlyphWiki license · GPL 2.0 · Apache 2.0 · MIT · 0BSD |
 
 **Fonts in Settings › Fonts**
 
-Each is downloaded only when you choose Get, from this repository's [Fonts](https://github.com/eabrodie74/TwinScript/releases/tag/fonts) release, which holds the font files unchanged from their makers — [Google Fonts](https://github.com/google/fonts), Taiwan's Ministry of Education, the [全字庫 CNS11643](https://www.cns11643.gov.tw) project and the designers' own repositories — each with its license. Fonts without a live preview have a picture of a sample line, drawn from the font. All are free to use, in TwinScript or any other app.
+Each is downloaded only when you choose Get, from this repository's [Fonts](https://github.com/eabrodie74/TwinScript/releases/tag/fonts) release, which holds the font files unchanged from their makers — [Google Fonts](https://github.com/google/fonts), Taiwan's Ministry of Education, the [全字庫 CNS11643](https://www.cns11643.gov.tw) project, Academia Sinica and the designers' own repositories and sites — each with its license. Fonts without a live preview have a picture of a sample line, drawn from the font. All are free to use, in TwinScript or any other app.
 
 | Font | Designed by | Script · style | License |
 |---|---|---|---|
@@ -61,9 +61,9 @@ Each is downloaded only when you choose Get, from this repository's [Fonts](http
 | [LXGW Marker Gothic](https://fonts.google.com/specimen/LXGW+Marker+Gothic) | LXGW | Traditional · Display | SIL OFL 1.1 |
 | [WDXL Lubrifont TC](https://fonts.google.com/specimen/WDXL+Lubrifont+TC) | NightFurySL2001 | Traditional · Display | SIL OFL 1.1 |
 | [WDXL Lubrifont SC](https://fonts.google.com/specimen/WDXL+Lubrifont+SC) | NightFurySL2001 | Simplified · Display | SIL OFL 1.1 |
-| [Bpmf Zihi Kai Std](https://fonts.google.com/specimen/Bpmf+Zihi+Kai+Std) | But Ko | Traditional · Zhuyin | SIL OFL 1.1 |
-| [Bpmf Huninn](https://fonts.google.com/specimen/Bpmf+Huninn) | But Ko · justfont | Traditional · Zhuyin | SIL OFL 1.1 |
-| [Bpmf Iansui](https://fonts.google.com/specimen/Bpmf+Iansui) | But Ko | Traditional · Zhuyin | SIL OFL 1.1 |
+| [Bpmf Zihi Kai Std](https://fonts.google.com/specimen/Bpmf+Zihi+Kai+Std) | But Ko | Traditional · Readings | SIL OFL 1.1 |
+| [Bpmf Huninn](https://fonts.google.com/specimen/Bpmf+Huninn) | But Ko · justfont | Traditional · Readings | SIL OFL 1.1 |
+| [Bpmf Iansui](https://fonts.google.com/specimen/Bpmf+Iansui) | But Ko | Traditional · Readings | SIL OFL 1.1 |
 | [Ma Shan Zheng](https://fonts.google.com/specimen/Ma+Shan+Zheng) | Ma ShanZheng | Simplified · Handwriting | SIL OFL 1.1 |
 | [Zhi Mang Xing](https://fonts.google.com/specimen/Zhi+Mang+Xing) | Wei Zhimang | Simplified · Handwriting | SIL OFL 1.1 |
 | [Liu Jian Mao Cao](https://fonts.google.com/specimen/Liu+Jian+Mao+Cao) | Liu Zhengjiang | Simplified · Handwriting | SIL OFL 1.1 |
@@ -89,6 +89,126 @@ Each is downloaded only when you choose Get, from this repository's [Fonts](http
 | [未来荧黑 Glow Sans SC](https://fonts.google.com/specimen/未来荧黑+Glow+Sans+SC) | Project Welai | Simplified · Sans | SIL OFL 1.1 |
 | [得意黑 Smiley Sans](https://github.com/atelier-anchor/smiley-sans) | atelierAnchor | Simplified · Display | SIL OFL 1.1 |
 | [寒蝉半圆体 ChillRound M](https://github.com/Warren2060/ChillRound) | ChillType | Simplified · Rounded | SIL OFL 1.1 |
+| [源樣黑體 GenYo Gothic](None) | ButTaiwan | Traditional · Sans | SIL OFL 1.1 |
+| [源樣明體 GenYo Min](None) | ButTaiwan | Traditional · Serif | SIL OFL 1.1 |
+| [台北黑體 Taipei Sans TC](None) | JT Foundry | Traditional · Sans | SIL OFL 1.1 |
+| [LINE Seed TW](None) | LY Corporation | Traditional · Sans | SIL OFL 1.1 |
+| [資源圓體 Resource Han Rounded TW](None) | CyanoHao | Traditional · Rounded | SIL OFL 1.1 |
+| [台灣圓體 Taiwan Pearl](None) | Max (max32002) | Traditional · Rounded | SIL OFL 1.1 |
+| [獅尾圓體 Swei Gothic](None) | Max (max32002) | Traditional · Rounded | SIL OFL 1.1 |
+| [獅尾四季春 Swei Spring](None) | Max (max32002) | Traditional · Serif | SIL OFL 1.1 |
+| [辰宇落雁體 ChenYuluoyan](None) | 王立宇 and 劉韋辰 | Traditional · Handwriting | SIL OFL 1.1 |
+| [饅頭黑體 Mantou Sans](None) | mant0u0 | Traditional · Display | SIL OFL 1.1 |
+| [大波浪圓體 Pop Gothic](None) | Max (max32002) | Traditional · Display | SIL OFL 1.1 |
+| [馬路口圓體 Maruko Gothic](None) | Max (max32002) | Traditional · Rounded | SIL OFL 1.1 |
+| [苦累蛙圓體 Kurewa Gothic](None) | Max (max32002) | Traditional · Handwriting | SIL OFL 1.1 |
+| [繁梅黑體 Fanmei Hei](None) | LXGW | Traditional · Sans | 0BSD |
+| [繁梅明體 Fanmei Ming](None) | LXGW | Traditional · Serif | 0BSD |
+| [彭蠡文楷 Pengli WenKai](None) | LXGW | Traditional · Kai | SIL OFL 1.1 |
+| [蒹葭楷 Chienchia Kai](None) | Tsao-Tung | Traditional · Kai | SIL OFL 1.1 |
+| [悠哉字體 Yozai](None) | LXGW | Simplified · Handwriting | SIL OFL 1.1 |
+| [俐方體11號 Cubic 11](None) | ACh-K | Traditional · Pixel | SIL OFL 1.1 |
+| [縫合像素 Fusion Pixel TW](None) | TakWolf | Traditional · Pixel | SIL OFL 1.1 |
+| [縫合像素 Fusion Pixel HK](None) | TakWolf | Hong Kong · Pixel | SIL OFL 1.1 |
+| [缝合像素 Fusion Pixel SC](None) | TakWolf | Simplified · Pixel | SIL OFL 1.1 |
+| [精品點陣體9×9 BoutiqueBitmap 9×9](None) | scott0107000 | Traditional · Pixel | SIL OFL 1.1 |
+| [精品點陣體9×9 港 BoutiqueBitmap 9×9 HK](None) | scott0107000 | Hong Kong · Pixel | SIL OFL 1.1 |
+| [精品點陣體7×7 BoutiqueBitmap 7×7](None) | scott0107000 | Traditional · Pixel | SIL OFL 1.1 |
+| [教育部標準宋體](None) | Ministry of Education | Traditional · Serif | CC BY-ND 3.0 TW (unchanged; © 中華民國教育部) |
+| [教育部標準隸書](None) | Ministry of Education | Traditional · Calligraphy | CC BY-ND 3.0 TW (unchanged; © 中華民國教育部) |
+| [崇羲篆體 Chongxi Small Seal](None) | Academia Sinica | Traditional · Calligraphy | CC BY-ND 3.0 TW or later (unchanged; 中央研究院 小學堂) |
+| [自由香港楷書 Free HK Kai](None) | Free HK Fonts | Hong Kong · Kai | CC BY 4.0 |
+| [芫茜雅楷 Jyunsai Kaai](None) | ItMarki | Hong Kong · Kai | SIL OFL 1.1 |
+| [香港民間字集 HKCS Traditional](None) | hfhchan | Hong Kong · Serif | SIL OFL 1.1 |
+| [Z工坊像素黑體 ZLabs Pixel HK](None) | Astro-2539 | Hong Kong · Pixel | SIL OFL 1.1 |
+| [Z工坊像素黑体 ZLabs Pixel SC](None) | Astro-2539 | Simplified · Pixel | SIL OFL 1.1 |
+| [隨峰體Plus The Peak Font Plus](None) | cjkFonts | Hong Kong · Handwriting | SIL OFL 1.1 |
+| [全瀨體 cjkFonts AllSeto](None) | cjkFonts | Traditional · Handwriting | SIL OFL 1.1 |
+| [莫大毛筆 Bakudai](None) | Max (max32002) | Traditional · Calligraphy | SIL OFL 1.1 |
+| [正風毛筆 MasaFont](None) | Max (max32002) | Traditional · Calligraphy | SIL OFL 1.1 |
+| [何某手寫體 NaniFont](None) | Max (max32002) | Traditional · Handwriting | SIL OFL 1.1 |
+| [貓啃什錦黑 Maoken Assorted Sans TC](None) | Skr-ZERO | Traditional · Display | SIL OFL 1.1 |
+| [玄冬楷书 Xuandong Kaishu](None) | Skr-ZERO | Simplified · Calligraphy | SIL OFL 1.1 |
+| [館閣楷 GuanGe Kai](None) | wainshine | Traditional · Kai | SIL OFL 1.1 |
+| [館閣楷 B GuanGe Kai B](None) | wainshine | Traditional · Kai | SIL OFL 1.1 |
+| [館閣楷 C GuanGe Kai C](None) | wainshine | Traditional · Kai | SIL OFL 1.1 |
+| [玄宗体 XuanZongTi](None) | kaonashi-tyc | Simplified · Calligraphy | SIL OFL 1.1 |
+| [漓雨手书 Liyu Shoushu](None) | InkPantherType | Simplified · Calligraphy | SIL OFL 1.1 |
+| [寒蝉拙楷体 Chill Zhuo Kai](None) | ChillType | Simplified · Calligraphy | SIL OFL 1.1 |
+| [齊伋體 Qiji](None) | Lingdong Huang | Traditional · Serif | SIL OFL 1.1 |
+| [香萃刻宋 Xiangcui Kesong](None) | Miiiller | Simplified · Serif | SIL OFL 1.1 |
+| [寒蟬活宋體 Chill Huo Song](None) | ChillType | Traditional · Serif | SIL OFL 1.1 |
+| [寒蟬活楷體 Chill Huo Kai](None) | ChillType | Traditional · Kai | SIL OFL 1.1 |
+| [尚古明體 Shanggu Serif](None) | GuiWonder | Traditional · Serif | SIL OFL 1.1 |
+| [尚古黑體 Shanggu Sans](None) | GuiWonder | Traditional · Sans | SIL OFL 1.1 |
+| [華英明朝 Huaying Mincho](None) | GuiWonder | Traditional · Serif | IPA Font License 1.0 |
+| [月星楷 Moon Stars Kai](None) | GuiWonder | Traditional · Kai | SIL OFL 1.1 |
+| [初夏明朝 Early Summer Serif](None) | GuiWonder | Traditional · Serif | SIL OFL 1.1 |
+| [朱雀仿宋 Zhuque Fangsong](None) | TrionesType | Simplified · Serif | SIL OFL 1.1 |
+| [小赖字体 Xiaolai](None) | LXGW | Simplified · Handwriting | SIL OFL 1.1 |
+| [一粟華莎 Yisu Huasha](None) | zjlgdx | Traditional · Handwriting | SIL OFL 1.1 |
+| [一粟漏痕 Yisu Louhen](None) | zjlgdx | Traditional · Handwriting | SIL OFL 1.1 |
+| [一粟印泥 Yisu Yinni](None) | zjlgdx | Traditional · Handwriting | SIL OFL 1.1 |
+| [昌明體 ChangMing Serif TC](None) | ivanusto | Traditional · Serif | SIL OFL 1.1 |
+| [霞鶩晰黑 LXGW XiHei](None) | LXGW | Traditional · Sans | IPA Font License 1.0 |
+| [霞鶩晰黑 CL LXGW XiHei CL](None) | LXGW | Traditional · Sans | IPA Font License 1.0 |
+| [霞鶩緻宋 LXGW ZhiSong](None) | LXGW | Traditional · Serif | IPA Font License 1.0 |
+| [霞鶩緻宋 CL LXGW ZhiSong CL](None) | LXGW | Traditional · Serif | IPA Font License 1.0 |
+| [Ｂ５晰黑體 B5 XiHei](None) | LXGW | Traditional · Sans | IPA Font License 1.0 |
+| [Ｂ５緻明體 B5 ZhiMing](None) | LXGW | Traditional · Serif | IPA Font License 1.0 |
+| [曉聲通秋茄 ToneOZ Tsuipita](None) | jeffreyxuan | Traditional · Handwriting | SIL OFL 1.1 |
+| [方舟像素 Ark Pixel TW](None) | TakWolf | Traditional · Pixel | SIL OFL 1.1 |
+| [方舟像素 Ark Pixel SC](None) | TakWolf | Simplified · Pixel | SIL OFL 1.1 |
+| [美績點陣體 Miseki Bitmap](None) | ItMarki | Traditional · Pixel | SIL OFL 1.1 |
+| [目哉像素 Muzai Pixel](None) | DWNfonts | Simplified · Pixel | SIL OFL 1.1 |
+| [寒蝉点阵体 Chill Bitmap](None) | ChillType | Simplified · Pixel | SIL OFL 1.1 |
+| [文泉驿点阵宋体 WenQuanYi Bitmap Song](None) | WenQuanYi | Simplified · Pixel | GPL 2.0 |
+| [点阵宋体 Dotted Songti](None) | wixette | Simplified · Pixel | GPL 2.0 |
+| [GNU Unifont](None) | Unifoundry | Simplified · Pixel | SIL OFL 1.1 (or GPL 2.0 with font embedding exception) |
+| [文津宋体 WenJin Mincho](None) | takushun-wu | Simplified · Serif | SIL OFL 1.1 |
+| [BabelStone Han](None) | Andrew West | Simplified · Serif | Arphic Public License |
+| [上元明朝 Lantern Ming](None) | GuiWonder | Traditional · Serif | GlyphWiki license |
+| [花園明朝 Hanazono Mincho](None) | GlyphWiki | Traditional · Serif | Hanazono Font License or SIL OFL 1.1 |
+| [文鼎PL細上海宋 AR PL UMing](None) | Arphic | Traditional · Serif | Arphic Public License |
+| [文鼎PL中楷 AR PL UKai](None) | Arphic | Traditional · Kai | Arphic Public License |
+| [霞鹜臻楷 LXGW ZhenKai](None) | LXGW | Simplified · Kai | SIL OFL 1.1 |
+| [975圆体 LXGW 975 Yuan](None) | LXGW | Simplified · Rounded | SIL OFL 1.1 |
+| [霞鹜铭心宋 LXGW Heart Serif](None) | LXGW | Simplified · Serif | IPA Font License 1.0 |
+| [寒蝉锦书宋 Chill Jinshu Song](None) | ChillType | Simplified · Serif | SIL OFL 1.1 |
+| [寒蝉正楷体 Chill Kai](None) | ChillType | Simplified · Kai | SIL OFL 1.1 |
+| [寒蝉圆黑体 Chill Round Gothic](None) | ChillType | Simplified · Rounded | SIL OFL 1.1 |
+| [寒蝉端黑宋 Chill Duan Hei Song](None) | ChillType | Simplified · Serif | SIL OFL 1.1 |
+| [寒蝉高黑体 Chill G Sans](None) | ChillType | Simplified · Display | SIL OFL 1.1 |
+| [寒蝉宽黑体 Chill K Sans](None) | ChillType | Simplified · Display | SIL OFL 1.1 |
+| [寒蝉活仿宋 Chill Huo Fang Song](None) | ChillType | Simplified · Serif | SIL OFL 1.1 |
+| [演示春风楷 Slide Chunfeng](None) | 演示字体 | Simplified · Kai | SIL OFL 1.1 |
+| [演示秋鸿楷 Slide Qiuhong](None) | 演示字体 | Simplified · Kai | SIL OFL 1.1 |
+| [演示夏行楷 Slide Xiaxing](None) | 演示字体 | Simplified · Calligraphy | SIL OFL 1.1 |
+| [演示悠然小楷 Slide Youran](None) | 演示字体 | Simplified · Kai | SIL OFL 1.1 |
+| [荆南麦圆体 KN Maiyuan](None) | Kingnam Type | Simplified · Handwriting | SIL OFL 1.1 |
+| [荆南波波黑 KN Bobohei](None) | Kingnam Type | Simplified · Display | SIL OFL 1.1 |
+| [荆南缘默体 KN Yuanmo](None) | Kingnam Type | Simplified · Display | SIL OFL 1.1 |
+| [猫啃网风雅宋 Maoken FengYa Song](None) | Maoken | Simplified · Serif | SIL OFL 1.1 |
+| [猫啃什锦黑 Maoken Assorted Sans](None) | Maoken | Simplified · Display | SIL OFL 1.1 |
+| [龙珠体 LongZhu Ti](None) | Maoken | Simplified · Display | SIL OFL 1.1 |
+| [猫啃硬笔楷书 Maoken YingBi Kaishu](None) | Maoken | Simplified · Handwriting | SIL OFL 1.1 |
+| [猫啃糖圆体 Maoken TangYuan](None) | Maoken | Simplified · Rounded | SIL OFL 1.1 |
+| [抖音美好体 Douyin Sans](None) | ByteDance | Simplified · Display | SIL OFL 1.1 |
+| [铁蒺藜体 Tiejili](None) | Buernia | Simplified · Display | SIL OFL 1.1 |
+| [香萃等粗宋 Xiangcui Dengcu Song](None) | Miiiller | Simplified · Serif | SIL OFL 1.1 |
+| [香萃自在舒畅黑 Xiangcui Wave Sans](None) | Miiiller | Simplified · Sans | SIL OFL 1.1 |
+| [香萃零度黑 Xiangcui Zero Hei](None) | Miiiller | Simplified · Display | SIL OFL 1.1 |
+| [余繁丹青宋 YuFan DanQing Song](None) | chilingg | Simplified · Serif | SIL OFL 1.1 |
+| [余繁新语体 YuFan XinYu](None) | chilingg | Simplified · Display | MIT |
+| [游趣体 Child Fun Sans](None) | Des-Magmeta | Simplified · Display | SIL OFL 1.1 |
+| [快去写作业 CEF Fonts](None) | Partyb0ssishere | Simplified · Handwriting | SIL OFL 1.1 |
+| [权衡度量体 QuanHengDuLiang](None) | kaonashi-tyc | Simplified · Calligraphy | MIT |
+| [文渊圆体 WenYuan Rounded](None) | takushun-wu | Simplified · Rounded | SIL OFL 1.1 |
+| [资源圆体 Resource Han Rounded CN](None) | CyanoHao | Simplified · Rounded | SIL OFL 1.1 |
+| [莲生灵光体 Liansheng Lingguang](None) | kim-wing | Simplified · Display | Arphic Public License |
+| [飞花宋体 FlyFlower Song](None) | Skr-ZERO | Simplified · Serif | GlyphWiki license |
+| [文泉驿正黑 WenQuanYi Zen Hei](None) | WenQuanYi | Simplified · Sans | GPL 2.0 with font embedding exception |
+| [文泉驿微米黑 WenQuanYi Micro Hei](None) | WenQuanYi | Simplified · Sans | Apache 2.0 (or GPL 3.0) |
 
 **Notes**
 
