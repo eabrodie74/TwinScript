@@ -1,4 +1,4 @@
-<p align="center"><img src="docs/images/app-icon.png" width="128" alt="TwinScript icon"></p>
+<p align="center"><picture><source srcset="docs/images/logo-dark.png" media="(prefers-color-scheme: dark)"><img src="docs/images/logo.png" width="128" alt="TwinScript logo"></picture></p>
 
 <h1 align="center">TwinScript</h1>
 
