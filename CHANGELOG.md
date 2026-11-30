@@ -1,5 +1,14 @@
 # Changelog
 
+## 1.4.9 (November 2026)
+
+- **358 more fonts** in Settings › Fonts, 582 in all, each checked for wrong or blank characters before it was added:
+  - **Brand fonts:** OPPO Sans, HONOR Sans, MiSans, vivo Sans, HarmonyOS Sans, 阿里巴巴普惠体 and the 阿里妈妈 fonts, 钉钉进步体, 淘宝买菜体, 斗鱼追光体, 长城共享体 and more.
+  - **Chinese type makers:** 35 乐米 fonts, 24 平方 handwriting fonts, 13 江城 fonts, the four free 方正 fonts, and families from 仓耳, 庞门正道, 站酷, 优设, 千图, 鼎猎, 三极, 云峰, 金字社 and 叶根友.
+  - **Old print and typewriters:** 京华老宋体, the 汇文 fonts, 朝华打字机 and 迫真打字油印体, and 全字库说文解字 small seal.
+  - **From GitHub:** the decorative 獅尾 family (sugar, marker, toothpaste, nuts and darts), 寒蟬活字, 韻草體 cursive, the 纳米 fonts, 致一 Serif and Sans, 學參 Ming and Kai, 水木 Ming and Gothic, and 喃那宋 for Chữ Nôm.
+  - **Pixel fonts:** LanaPixel, Silver, 全小素 QuanPixel, 核心像素体, 長坂點宋, Z工坊像素圓體 and more.
+
 ## 1.4.8 (November 2026)
 
 - **57 more fonts** in Settings › Fonts, 224 in all, each free to use in any app with its license:
