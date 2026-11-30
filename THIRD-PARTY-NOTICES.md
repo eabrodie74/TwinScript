@@ -34,7 +34,7 @@ TwinScript uses the following data, fonts and libraries. Thank you to everyone w
 | [Hanzi Writer](https://hanziwriter.org) | Stroke-order animation and writing practice | MIT |
 | [VoxHakka](https://voxhakka.github.io) (FormoSpeech) | Experimental Hakka voice, generated in advance from TwinScript's readings (optional, when available); with [FormoG2P](https://github.com/FormoSpeech/FormoG2P) (Apache 2.0) | CC BY-NC 4.0 (non-commercial) |
 | [Jigmo](https://kamichikoichi.github.io/jigmo/) and [Plangothic](https://github.com/Fitzgerald-Porthmouth-Koenigsegg/Plangothic_Project) | Fonts for rare characters (optional install) | CC0 · SIL Open Font License 1.1 |
-| Fonts in Settings › Fonts: [Google Fonts](https://github.com/google/fonts), [Ministry of Education](https://language.moe.gov.tw), [全字庫](https://www.cns11643.gov.tw), Academia Sinica, type designers on GitHub and their own sites | The 167 Chinese fonts listed below, for TwinScript and, if you choose, every app on your Mac (optional download) | SIL OFL 1.1 · CC BY-ND 3.0 TW · CC BY 4.0 · Open Government Data License · IPA Font License · Arphic Public License · GlyphWiki license · GPL 2.0 · Apache 2.0 · MIT · 0BSD |
+| Fonts in Settings › Fonts: [Google Fonts](https://github.com/google/fonts), [Ministry of Education](https://language.moe.gov.tw), [全字庫](https://www.cns11643.gov.tw), Academia Sinica, type designers on GitHub and their own sites | The 224 Chinese fonts listed below, for TwinScript and, if you choose, every app on your Mac (optional download) | SIL OFL 1.1 · CC BY-ND 3.0 TW · CC BY 4.0 · Open Government Data License · IPA Font License · Arphic Public License · GlyphWiki license · GPL 2.0 · Apache 2.0 · MIT · 0BSD |
 
 **Fonts in Settings › Fonts**
 
@@ -209,6 +209,63 @@ Each is downloaded only when you choose Get, from this repository's [Fonts](http
 | [飞花宋体 FlyFlower Song](None) | Skr-ZERO | Simplified · Serif | GlyphWiki license |
 | [文泉驿正黑 WenQuanYi Zen Hei](None) | WenQuanYi | Simplified · Sans | GPL 2.0 with font embedding exception |
 | [文泉驿微米黑 WenQuanYi Micro Hei](None) | WenQuanYi | Simplified · Sans | Apache 2.0 (or GPL 3.0) |
+| [宙黑體 Zev Hei TC](None) | Tamcy (Chiron Fonts) | Traditional · Sans | SIL OFL 1.1 |
+| [IBM Plex Sans SC](None) | IBM | Simplified · Sans | SIL OFL 1.1 |
+| [IBM Plex Sans TC](None) | IBM | Traditional · Sans | SIL OFL 1.1 |
+| [械黑 Frex Sans](None) | Maoken | Simplified · Sans | SIL OFL 1.1 |
+| [Cascadia Next SC](None) | Microsoft | Simplified · Monospace | SIL OFL 1.1 |
+| [Cascadia Next TC](None) | Microsoft | Traditional · Monospace | SIL OFL 1.1 |
+| [Maple Mono CN](None) | subframe7536 | Simplified · Monospace | SIL OFL 1.1 |
+| [LXGW Bright Code TC](None) | LXGW | Traditional · Monospace | SIL OFL 1.1 |
+| [LXGW Bright TC](None) | LXGW | Traditional · Kai | SIL OFL 1.1 |
+| [新晰黑 Code NeoXiHei Code](None) | LXGW | Simplified · Monospace | IPA Font License 1.0 |
+| [香菜碼 Cilantro Code Mono](None) | DraftingDreamer | Traditional · Monospace | SIL OFL 1.1 |
+| [无界黑 Unbounded Sans](None) | Maoken | Simplified · Display | SIL OFL 1.1 |
+| [猫啃网扛重族 Maoken Heavy Labourer](None) | Maoken | Simplified · Display | SIL OFL 1.1 |
+| [Empo Sans](None) | AlloyDome | Simplified · Sans | SIL OFL 1.1 |
+| [獅尾黑體 Swei Sans](None) | Max (max32002) | Traditional · Sans | SIL OFL 1.1 |
+| [獅尾XD珍珠 Swei XD Pearl](None) | Max (max32002) | Traditional · Rounded | SIL OFL 1.1 |
+| [獅尾快剪黑體 Swei Shear Sans](None) | Max (max32002) | Traditional · Display | SIL OFL 1.1 |
+| [獅尾半月 Swei Half Moon](None) | Max (max32002) | Traditional · Display | SIL OFL 1.1 |
+| [獅尾B2黑體 Swei B2 Sans](None) | Max (max32002) | Traditional · Display | SIL OFL 1.1 |
+| [獅尾惡魔黑體 Swei Devil Sans](None) | Max (max32002) | Traditional · Display | SIL OFL 1.1 |
+| [獅尾尖刺黑體 Swei Spike Sans](None) | Max (max32002) | Traditional · Display | SIL OFL 1.1 |
+| [獅尾骨頭黑體 Swei Bone Sans](None) | Max (max32002) | Traditional · Display | SIL OFL 1.1 |
+| [獅尾三角黑體 Swei 3T Sans](None) | Max (max32002) | Traditional · Display | SIL OFL 1.1 |
+| [獅尾蝙蝠圓體 Swei Bat Sans](None) | Max (max32002) | Traditional · Display | SIL OFL 1.1 |
+| [獅尾肉丸 Swei Meatball](None) | Max (max32002) | Traditional · Serif | SIL OFL 1.1 |
+| [寒蝉德黑体 Chill DIN Gothic](None) | ChillType | Simplified · Sans | SIL OFL 1.1 |
+| [嗷呜等高体 Howling EqHi Sans](None) | howlingFounts | Simplified · Sans | SIL OFL 1.1 |
+| [圆构黑体 Geource Sans](None) | howlingFounts | Simplified · Sans | SIL OFL 1.1 |
+| [檎风黑体 Qyn Flavor Grotesk](None) | howlingFounts | Simplified · Sans | SIL OFL 1.1 |
+| [文渊黑体 WenYuan Sans](None) | takushun-wu | Simplified · Sans | SIL OFL 1.1 |
+| [文渊宋体 WenYuan Serif](None) | takushun-wu | Simplified · Serif | SIL OFL 1.1 |
+| [寒蝉全圆体 Chill Round F](None) | ChillType | Simplified · Rounded | SIL OFL 1.1 |
+| [更纱黑体 Sarasa Gothic SC](None) | Belleve Invis | Simplified · Sans | SIL OFL 1.1 |
+| [更紗黑體 Sarasa Gothic TC](None) | Belleve Invis | Traditional · Sans | SIL OFL 1.1 |
+| [更紗黑體 Sarasa Gothic HC](None) | Belleve Invis | Hong Kong · Sans | SIL OFL 1.1 |
+| [Mochi Mono](None) | Euphrosina | Simplified · Monospace | SIL OFL 1.1 |
+| [古馬路口1號 Old Maruko 1](None) | Max (max32002) | Traditional · Display | SIL OFL 1.1 |
+| [嗷呜碎瘾黑 Howl Shattered Display](None) | howlingFounts | Simplified · Display | SIL OFL 1.1 |
+| [嗷呜碎黑体 Howl Shattered Grotesque](None) | howlingFounts | Simplified · Display | SIL OFL 1.1 |
+| [包参谋慧庭手写体 BaoCanMou HuiTing](None) | 易慧庭 | Simplified · Calligraphy | SIL OFL 1.1 |
+| [智勇大同体 Zhiyong Datong](None) | 贾智勇 | Simplified · Calligraphy | SIL OFL 1.1 |
+| [鹅管楷 Goosequill Kai](None) | ickb2u | Simplified · Calligraphy | Arphic Public License |
+| [擬草體 Computer Grass](None) | Lingdong Huang | Traditional · Calligraphy | Arphic Public License |
+| [膠帶體 Duct Tape](None) | Lingdong Huang | Traditional · Display | Arphic Public License |
+| [敬峰中山王篆 JFZSK Seal Script](None) | 刘敬峰 | Simplified · Calligraphy | SIL OFL 1.1 |
+| [余繁细柳体 YuFan XiLiu](None) | chilingg | Simplified · Display | SIL OFL 1.1 |
+| [余繁真素体 YuFan ZhenSu](None) | chilingg | Simplified · Display | SIL OFL 1.1 |
+| [传趣体 Chuan Qu](None) | Steve-Yuu | Simplified · Display | SIL OFL 1.1 |
+| [有梦体 Yomeng Script](None) | Thoms Liu | Simplified · Handwriting | SIL OFL 1.1 |
+| [写意体 YShi-Written](None) | Steve-Yuu | Simplified · Handwriting | SIL OFL 1.1 |
+| [中規中矩體 ProperScript](None) | peihe07 | Traditional · Handwriting | SIL OFL 1.1 |
+| [戏墨宋 Xi Mo Song Ink](None) | okko10086 | Simplified · Display | SIL OFL 1.1 |
+| [戏墨彩 Xi Mo Cai](None) | okko10086 | Simplified · Display | SIL OFL 1.1 |
+| [香萃打字机体 Xiangcui Typewriter](None) | Miiiller | Simplified · Serif | SIL OFL 1.1 |
+| [寒蝉有机体 Chill Organic](None) | ChillType | Simplified · Display | SIL OFL 1.1 |
+| [寒蝉无机体 Chill Inorganic](None) | ChillType | Simplified · Display | SIL OFL 1.1 |
+| [纳米空型黑 Nano KongHinh Hei](None) | 纳挼字库 | Simplified · Display | SIL OFL 1.1 |
 
 **Notes**
 

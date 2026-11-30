@@ -1,5 +1,13 @@
 # Changelog
 
+## 1.4.8 (November 2026)
+
+- **57 more fonts** in Settings › Fonts, 224 in all, each free to use in any app with its license:
+  - **Modern:** 宙黑體 Zev Hei (a variable font), IBM Plex Sans SC and TC, 械黑 Frex Sans, Empo Sans, 更紗黑體 Sarasa Gothic (Simplified, Taiwan and Hong Kong), 文渊黑体 and 宋体, 寒蝉德黑体 and more.
+  - **For code:** Microsoft's Cascadia Next SC and TC, Maple Mono CN, LXGW Bright Code, 新晰黑 Code, 香菜碼 and Mochi Mono.
+  - **Artistic:** the decorative 獅尾 family (arrowheads, spikes, bones, triangles, bat ears, meatballs), worn-print 古馬路口, shattered and hollow display faces, ink-blot 戏墨, and poster weights.
+  - **Calligraphy and handwriting:** brush-pen 包参谋慧庭, goose-quill 鹅管楷, algorithmic 擬草體, 膠帶體 duct tape, bronze-inscription seal script after the Zhongshan king, a typewriter face, and everyday pen hands.
+
 ## 1.4.7 (November 2026)
 
 - **120 more Chinese fonts** in Settings › Fonts, 167 in all, each free to use in TwinScript or any app on your Mac, with its license:
