@@ -1,5 +1,10 @@
 # Changelog
 
+## 1.4.11 (November 2026)
+
+- **Settings › Fonts opens at once.** With 586 fonts it had become slow to open; now fonts show as cards, three or two a row depending on the window's width, loaded a dozen at a time as you scroll.
+- **Find a font** by name or maker (Chinese or English), pick a maker from the new **Maker** menu (乐米, 平方, 江城, 獅尾 and more), and see how many fonts match.
+
 ## 1.4.10 (November 2026)
 
 - **4 more fonts** in Settings › Fonts, 586 in all: Arphic's original Big5 editions of 文鼎PL中楷 and 文鼎PL細明體, the 12-pixel 凤凰点阵体, and 核心像素体 drawn in round dots.
