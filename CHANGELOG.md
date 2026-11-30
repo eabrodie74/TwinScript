@@ -1,5 +1,10 @@
 # Changelog
 
+## 1.4.10 (November 2026)
+
+- **4 more fonts** in Settings › Fonts, 586 in all: Arphic's original Big5 editions of 文鼎PL中楷 and 文鼎PL細明體, the 12-pixel 凤凰点阵体, and 核心像素体 drawn in round dots.
+- **Newer versions** of the Silver pixel font (more characters; CC BY 4.0, from Poppy Works) and 凤凰点阵体 (1.02), straight from their makers.
+
 ## 1.4.9 (November 2026)
 
 - **358 more fonts** in Settings › Fonts, 582 in all, each checked for wrong or blank characters before it was added:

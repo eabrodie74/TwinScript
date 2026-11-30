@@ -34,7 +34,7 @@ TwinScript uses the following data, fonts and libraries. Thank you to everyone w
 | [Hanzi Writer](https://hanziwriter.org) | Stroke-order animation and writing practice | MIT |
 | [VoxHakka](https://voxhakka.github.io) (FormoSpeech) | Experimental Hakka voice, generated in advance from TwinScript's readings (optional, when available); with [FormoG2P](https://github.com/FormoSpeech/FormoG2P) (Apache 2.0) | CC BY-NC 4.0 (non-commercial) |
 | [Jigmo](https://kamichikoichi.github.io/jigmo/) and [Plangothic](https://github.com/Fitzgerald-Porthmouth-Koenigsegg/Plangothic_Project) | Fonts for rare characters (optional install) | CC0 · SIL Open Font License 1.1 |
-| Fonts in Settings › Fonts: [Google Fonts](https://github.com/google/fonts), [Ministry of Education](https://language.moe.gov.tw), [全字庫](https://www.cns11643.gov.tw), Academia Sinica, type designers on GitHub and their own sites, Chinese type makers | The 582 Chinese fonts listed below, for TwinScript and, if you choose, every app on your Mac (optional download) | SIL OFL 1.1 · CC BY-ND 3.0 TW · CC BY 4.0 · Open Government Data License · IPA Font License · Arphic Public License · GlyphWiki license · GPL 2.0 · Apache 2.0 · MIT · 0BSD · free fonts redistributed with their makers' permission |
+| Fonts in Settings › Fonts: [Google Fonts](https://github.com/google/fonts), [Ministry of Education](https://language.moe.gov.tw), [全字庫](https://www.cns11643.gov.tw), Academia Sinica, type designers on GitHub and their own sites, Chinese type makers | The 586 Chinese fonts listed below, for TwinScript and, if you choose, every app on your Mac (optional download) | SIL OFL 1.1 · CC BY-ND 3.0 TW · CC BY 4.0 · Open Government Data License · IPA Font License · Arphic Public License · GlyphWiki license · GPL 2.0 · Apache 2.0 · MIT · 0BSD · CC0 · free fonts redistributed with their makers' permission |
 
 **Fonts in Settings › Fonts**
 
@@ -171,6 +171,8 @@ Each is downloaded only when you choose Get, from this repository's [Fonts](http
 | [花園明朝 Hanazono Mincho](https://github.com/cjkvi/HanaMinAFDKO) | GlyphWiki | Traditional · Serif | Hanazono Font License or SIL OFL 1.1 |
 | [文鼎PL細上海宋 AR PL UMing](https://www.freedesktop.org/wiki/Software/CJKUnifonts/) | Arphic | Traditional · Serif | Arphic Public License |
 | [文鼎PL中楷 AR PL UKai](https://www.freedesktop.org/wiki/Software/CJKUnifonts/) | Arphic | Traditional · Kai | Arphic Public License |
+| [文鼎PL中楷 Big5 AR PL KaitiM Big5](https://www.freedesktop.org/wiki/Software/CJKUnifonts/) | Arphic | Traditional · Kai | Arphic Public License |
+| [文鼎PL細明體 AR PL Mingti2L Big5](https://www.freedesktop.org/wiki/Software/CJKUnifonts/) | Arphic | Traditional · Serif | Arphic Public License |
 | [霞鹜臻楷 LXGW ZhenKai](https://github.com/lxgw/LxgwZhenKai) | LXGW | Simplified · Kai | SIL OFL 1.1 |
 | [975圆体 LXGW 975 Yuan](https://github.com/lxgw/975Yuan) | LXGW | Simplified · Rounded | SIL OFL 1.1 |
 | [霞鹜铭心宋 LXGW Heart Serif](https://github.com/lxgw/LxgwHeartSerif) | LXGW | Simplified · Serif | IPA Font License 1.0 |
@@ -400,7 +402,8 @@ Each is downloaded only when you choose Get, from this repository's [Fonts](http
 | [文道潮黑体 Wendao Chaohei](https://www.zcool.com.cn/work/ZNjIxMzAwMTY=.html) | 文道 WDZK | Simplified · Sans | Free font, redistributed with the maker's permission |
 | [字体传奇南安体 Ziti Chuanqi Nan'an](https://mp.weixin.qq.com/s/H_8hmYBVQXL75rgpk_RjFA) | 字体传奇 Ziticq | Simplified · Display | Free font, redistributed with the maker's permission |
 | [鸿蒙黑体 HarmonyOS Sans](https://developer.huawei.com/consumer/cn/design/resource/) | Huawei | Simplified · Sans | Free font, redistributed with the maker's permission |
-| [凤凰点阵体 Vonwaon Bitmap](https://timothyqiu.itch.io/vonwaon-bitmap) | Haoyu Qiu | Simplified · Pixel | Free font, redistributed with the maker's permission |
+| [凤凰点阵体 16 Vonwaon Bitmap 16](https://timothyqiu.itch.io/vonwaon-bitmap) | Haoyu Qiu | Simplified · Pixel | CC0 |
+| [凤凰点阵体 12 Vonwaon Bitmap 12](https://timothyqiu.itch.io/vonwaon-bitmap) | Haoyu Qiu | Simplified · Pixel | CC0 |
 | [设计师爱心体1号字 Shejishi Aixin No. 1](https://www.zcool.com.cn/work/ZNTM2MDk0MDQ=.html) | 刘兵克 Liu Bingke | Simplified · Display | Free font, redistributed with the maker's permission |
 | [千图雪花体 Qiantu Xuehua](https://www.58pic.com/index.php?m=qtwFontPage&a=index) | 千图网 58pic | Simplified · Display | Free font, redistributed with the maker's permission |
 | [千图纤墨体 Qiantu Xianmo](https://www.58pic.com/index.php?m=qtwFontPage&a=index) | 千图网 58pic | Simplified · Handwriting | Free font, redistributed with the maker's permission |
@@ -458,7 +461,7 @@ Each is downloaded only when you choose Get, from this repository's [Fonts](http
 | [王强手写体 Wang Qiang Shouxie](https://www.zcool.com.cn/work/ZMTg0MzY0NjA=.html) | 王强 Wang Qiang | Simplified · Handwriting | Free font, redistributed with the maker's permission |
 | [王强书法体 Wang Qiang Shufa](https://www.zcool.com.cn/work/ZMzQ2NDU4MzY=.html) | 王强 Wang Qiang | Simplified · Handwriting | Free font, redistributed with the maker's permission |
 | [cjkFonts 手写4 cjkFonts Handwriting 4](https://cjkfonts.io/blog/cjkfonts_handwriting4) | cjkFonts | Simplified · Handwriting | Free font, redistributed with the maker's permission |
-| [Silver像素體 Silver](https://poppyworks.itch.io/silver) | Poppy Works | Traditional · Pixel | Free font, redistributed with the maker's permission |
+| [Silver像素體 Silver](https://poppyworks.itch.io/silver) | Poppy Works | Traditional · Pixel | CC BY 4.0 (Poppy Works) |
 | [壹城劳拉手写体 Yicheng Laola](https://booth.pm/zh-cn/items/4189443) | 壱城 | Simplified · Handwriting | Free font, redistributed with the maker's permission |
 | [LanaPixel像素体 LanaPixel](https://opengameart.org/content/lanapixel-localization-friendly-pixel-font) | eishiya | Simplified · Pixel | Free font, redistributed with the maker's permission |
 | [全字庫說文解字 Quanziku Shuowen Jiezi](http://www.cns11643.gov.tw/) | 全字庫 CNS 11643 | Traditional · Calligraphy | Free font, redistributed with the maker's permission |
@@ -548,6 +551,7 @@ Each is downloaded only when you choose Get, from this repository's [Fonts](http
 | [南北詞宮譜宋體 Nanbei Cigongpu Song](https://mp.weixin.qq.com/s/ZEkiL0TVbrtl_llPSEBPeg) | zhengqingke | Traditional · Serif | Free font, redistributed with the maker's permission |
 | [中华薪火体 Zhonghua Xinhuo](https://www.bilibili.com/video/BV12WnyzTENN/) | 新华社 Xinhua | Simplified · Serif | Free font, redistributed with the maker's permission |
 | [核心像素体 Hexin Pixel Font](https://codeberg.org/DWNfonts/Hexin-Pixel-Font) | DWNfonts | Simplified · Pixel | SIL OFL 1.1 |
+| [核心像素体 圆点 Hexin Pixel Font Circle Dot](https://codeberg.org/DWNfonts/Hexin-Pixel-Font) | DWNfonts | Simplified · Pixel | SIL OFL 1.1 |
 | [吉利银河美好体 Jili Yinhe Meihao](https://mp.weixin.qq.com/s/4qE6_Hq7hyMka9VDPTByDg) | 吉利 Geely | Simplified · Sans | Free font, redistributed with the maker's permission |
 | [长城共享体 GWM Sans UI](https://www.gwm.com.cn/gwmsans/fontdownload.html) | 长城汽车 GWM | Simplified · Sans | Free font, redistributed with the maker's permission |
 | [小城拉风体 Xiaocheng Lafeng](https://mp.weixin.qq.com/s/zmJ-OscYNBzVqeA8AkKmHQ) | 小城字库 | Simplified · Display | Free font, redistributed with the maker's permission |
