@@ -2,7 +2,7 @@
 
 <h1 align="center">TwinScript</h1>
 
-<p align="center">Traditional and Simplified Chinese, twelve romanizations and a full Chinese–English dictionary, for the Mac.</p>
+<p align="center">Traditional and Simplified Chinese, twelve romanizations, a full Chinese–English dictionary and translation, for the Mac.</p>
 
 <p align="center">
   <a href="https://github.com/eabrodie74/TwinScript/releases/latest"><b>⬇︎ Download TwinScript for Mac</b></a>
@@ -11,7 +11,7 @@
 
 ![TwinScript Home](docs/images/home-screen.png)
 
-TwinScript converts Chinese between Traditional and Simplified, and writes it in Pinyin, Zhuyin, Jyutping, Tâi-lô, Hakka and seven other romanizations. It works on documents (keeping their formatting), file and folder names, song tags and lyrics, the clipboard, web pages in Chrome and Safari, and pictures. It also has an offline Chinese–English dictionary, a reader that puts the reading over every word, and a study list with flashcards and drills.
+TwinScript converts Chinese between Traditional and Simplified, and writes it in Pinyin, Zhuyin, Jyutping, Tâi-lô, Hakka and seven other romanizations. It works on documents (keeping their formatting), file and folder names, song tags and lyrics, the clipboard, web pages in Chrome and Safari, and pictures. It also has an offline Chinese–English dictionary, a reader that puts the reading over every word, a study list with flashcards and drills, and translation between English and Chinese.
 
 ## Contents
 
@@ -30,8 +30,10 @@ TwinScript converts Chinese between Traditional and Simplified, and writes it in
 ## Features
 
 ### Home
-- **Your day in one place:** words due for review, a word of the day, Quick Convert for a line of text, your recent searches and files, watch folders and the clipboard. **Customize** rearranges and resizes the cards.
-- **⌘K** opens one box to go to any page, run any action or look up a word.
+- **One box for anything you type, paste or drop:** Chinese in both scripts with its readings and words, English looked up or translated. Each is kept as a chat in the sidebar; pin chats or gather them into projects.
+- **Translation between English and Chinese**, by macOS on your Mac, or by Claude, ChatGPT or Gemini if you connect one (Settings › Translation). The readings shown are always TwinScript's own.
+- **Drop files and folders** to get the jobs that fit them: convert, fix song tags, find lyrics, rename, with Undo.
+- **⌘K** opens one box to go to any page, run any action or look up a word; **⌃⌥⌘K** opens it over any app, to convert the selected text or rename the selected Finder items.
 
 ### Convert anything with Chinese in it
 - **Documents keep their formatting:** Word, Excel, PowerPoint, OpenDocument, EPUB, RTF and PDF come out in the same format.
@@ -72,13 +74,14 @@ TwinScript converts Chinese between Traditional and Simplified, and writes it in
 - **Clipboard:** keyboard shortcuts, or convert everything you copy automatically.
 - **Watch folders:** new files that land in a folder are converted on their own.
 - **Sync between your Macs:** your Study List, notes, bookmarks and word lists, through iCloud Drive or a folder you choose (Settings › General).
+- **47 Chinese fonts to download** (Settings › Fonts), each with its licence, for every app on your Mac.
 - **Interface in English, 繁體中文 or 简体中文** (Settings › General).
 
 <img src="docs/images/study-page-traditional.png" alt="Study List, with the interface in Traditional Chinese">
 
 ## Install
 
-1. Download **TwinScript-1.4.5.pkg** from the [latest release](https://github.com/eabrodie74/TwinScript/releases/latest).
+1. Download **TwinScript-1.4.6.pkg** from the [latest release](https://github.com/eabrodie74/TwinScript/releases/latest).
 2. Open it and follow the installer. It's signed and notarized by Apple, so macOS opens it without warnings.
    - Under **Customize** you can untick **Fonts for rare characters**: Jigmo and Plangothic, about 100 MB, installed into `/Library/Fonts` so every app on your Mac can show characters macOS has no font for. TwinScript itself works without them.
 3. Open **TwinScript** from Applications. A short welcome tour shows the main features. You can open it again any time from **Help › Welcome Tour**.
@@ -122,12 +125,12 @@ The app comes with everything needed for conversion and romanization. The Dictio
 
 ## Updates
 
-TwinScript checks this repository's releases once a day and offers new versions. You can also check from **TwinScript › Check for Updates…**. Updates download the new installer, check its SHA-256, and open it.
+TwinScript checks this repository's releases at launch and every six hours, and says so at the foot of Home when a new version is out; click the note to update. You can also check from **TwinScript › Check for Updates…**. Updates download the new installer, check its SHA-256, and open it.
 
 ## Privacy
 
-- Conversion, romanization, OCR and the dictionary all run **on your Mac**. Your documents and text are never uploaded.
-- TwinScript goes online only for these: lyric searches (the song's title and artist go to the lyric sites), Wikidata lookups, Taiwanese pronunciation audio, plugin downloads, update checks, and once a day the list of new checked recordings from the [language-data branch](https://github.com/eabrodie74/TwinScript/tree/language-data) (nothing about you is sent; turn it off in Settings › Speech › Play contributed recordings). Reports and recordings you send go only where you send them, after you've checked them.
+- Conversion, romanization, OCR and the dictionary all run **on your Mac**. Your documents and text are never uploaded, with one exception you choose: if you pick Claude, ChatGPT or Gemini in Settings › Translation, the text you translate is sent to that company (macOS translation, the default, stays on your Mac).
+- TwinScript goes online only for these: lyric searches (the song's title and artist go to the lyric sites), Wikidata lookups, Taiwanese pronunciation audio, plugin and font downloads, update checks (TwinScript's own, and once a day the plugins' sources), and once a day the list of new checked recordings from the [language-data branch](https://github.com/eabrodie74/TwinScript/tree/language-data) (nothing about you is sent; turn it off in Settings › Speech › Play contributed recordings). Reports and recordings you send go only where you send them, after you've checked them.
 - No accounts, no analytics, no tracking.
 
 ## Help improve the readings

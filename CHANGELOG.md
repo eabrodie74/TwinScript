@@ -1,5 +1,17 @@
 # Changelog
 
+## 1.4.6 (November 2026)
+
+- **A new Home.** One box for anything you type, paste or drop: Chinese shows in both scripts with its readings and words, an English word is looked up, a sentence is translated. Each one is kept as a **chat** in the sidebar, with its own settings (romanization, region, tones); pin chats, or gather them into **projects**. A panel at the right shows today's reviews and your week, quick settings, and folders being watched. Settings › Appearance › Style still offers Today and Classic.
+- **Translation between English and Chinese**, for sentences, stories, songs and poems (songs and poems line by line). **macOS** translates on your Mac, free, and your text stays there (macOS 26 or later). Or connect **Claude**, **ChatGPT** or **Gemini** in Settings › Translation, with your own API key or their app signed in on your Mac: better with idioms and tone, with optional notes on idioms and allusions, but your text is sent to that company. Every translation says what made it, and the readings shown are always TwinScript's own.
+- **Drop files and folders on Home:** TwinScript sorts them by kind and offers the jobs that fit on one screen (convert documents and subtitles, fix song tags, find lyrics, rename), then shows the results with Show in Finder, Review and Undo.
+- **The Command Palette from any app:** **⌃⌥⌘K** opens it over whatever you're using, to convert the selected text to Traditional, Simplified or Pinyin, or, in Finder, rename the selected items. ⌘K still opens it inside TwinScript.
+- **47 Chinese fonts to download** in Settings › Fonts, from Google Fonts, Taiwan's Ministry of Education and 全字庫, and type designers such as ButTaiwan and LXGW, each with its licence. They go into your Mac's Fonts folder, so every app has them.
+- **The Plugins page** lists everything TwinScript can add, with each source's icon: dictionaries, recordings and voices, fonts and translation services.
+- **A meaning shown beside a reading is that reading's:** 都 *dōu* "all; both", not *dū* "metropolis".
+- **Updates are noted at the foot of Home** instead of a pop-up: a new TwinScript (checked at launch and every six hours), plugin updates (checked daily), and sync status while sync is on. TwinScript › Check for Updates… works as before.
+- A new logo and app icon.
+
 ## 1.4.5 (November 2026)
 
 - **Report a wrong reading, a missing word or a problem** from inside TwinScript. When you correct a reading with ✎, leave **Also send it to TwinScript** ticked; or use **Help › Report a Wrong Reading…**, **Suggest a Word…** or **Report a Problem…**. It opens a report already filled in, for you to check and send: on GitHub (a free account) or by email (no account). Nothing is sent from TwinScript itself. Every report is checked against the standard dictionaries before anything changes, and you get a reply either way.
