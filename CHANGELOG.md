@@ -1,5 +1,10 @@
 # Changelog
 
+## 1.5 (November 2026)
+
+- **Fonts in every weight.** 98 families gain the rest of the weights their makers publish (353 more), so 122 families now come from Thin to Black: the 獅尾 family, MiSans, HarmonyOS Sans, vivo Sans, HONOR Sans, 阿里巴巴普惠体, IBM Plex SC and TC, 更紗黑體, 資源圓體, 尚古, the 源樣 family, 仓耳 and more. Each card says how many weights a family has, and Get downloads them all.
+- **A Weight slider** in Settings › Fonts shows every card at the weight you choose, before you download anything.
+
 ## 1.4.11 (November 2026)
 
 - **Settings › Fonts opens at once.** With 586 fonts it had become slow to open; now fonts show as cards, three or two a row depending on the window's width, loaded a dozen at a time as you scroll.
