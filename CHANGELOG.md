@@ -1,5 +1,14 @@
 # Changelog
 
+## 1.6 (November 2026)
+
+- **A Chinese font manager.** Fonts has its own page now, with a sidebar of what's downloaded, what's in macOS, your favourites, updates, your own collections, and every maker.
+- **Favourites and collections:** heart any font, and group fonts into collections like "For slides" or "Kai for teaching".
+- **Turn fonts off and on:** a font turned off stays on your Mac but leaves every app's font menu until you turn it back on.
+- **Compare** up to six fonts side by side in your own text, at any size and weight.
+- **Details** shows a family's every weight from Thin to Black, what it is and where it comes from.
+- **Updates:** fonts you downloaded before their other weights were added, or whose makers released a new version, show Update.
+
 ## 1.5 (November 2026)
 
 - **Fonts in every weight.** 98 families gain the rest of the weights their makers publish (353 more), so 122 families now come from Thin to Black: the 獅尾 family, MiSans, HarmonyOS Sans, vivo Sans, HONOR Sans, 阿里巴巴普惠体, IBM Plex SC and TC, 更紗黑體, 資源圓體, 尚古, the 源樣 family, 仓耳 and more. Each card says how many weights a family has, and Get downloads them all.
