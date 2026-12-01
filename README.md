@@ -74,10 +74,12 @@ TwinScript converts Chinese between Traditional and Simplified, and writes it in
 - **Clipboard:** keyboard shortcuts, or convert everything you copy automatically.
 - **Watch folders:** new files that land in a folder are converted on their own.
 - **Sync between your Macs:** your Study List, notes, bookmarks and word lists, through iCloud Drive or a folder you choose (Settings › General).
-- **586 Chinese fonts to download** (the Fonts page: a font manager with favourites, collections and comparing), many in every weight from Thin to Black: sans and serif, kai, calligraphy and seal script, handwriting and brush, brand fonts, old print, Hong Kong forms, artistic display faces, coding fonts and pixel fonts, each with its licence, for every app on your Mac.
+- **586 Chinese fonts to download** (Settings › Fonts: a font manager with favourites, collections, turning fonts on and off, and comparing), many in every weight from Thin to Black: sans and serif, kai, calligraphy and seal script, handwriting and brush, brand fonts, old print, Hong Kong forms, artistic display faces, coding fonts and pixel fonts, each with its licence, for every app on your Mac.
 - **Interface in English, 繁體中文 or 简体中文** (Settings › General).
 
 <img src="docs/images/study-page-traditional.png" alt="Study List, with the interface in Traditional Chinese">
+
+<img src="docs/images/fonts-page.png" alt="Settings › Fonts, showing calligraphy fonts">
 
 ## Install
 
