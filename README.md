@@ -1,6 +1,6 @@
 <p align="center"><picture><source srcset="docs/images/wordmark-dark.png" media="(prefers-color-scheme: dark)"><img src="docs/images/wordmark.png" width="307" alt="TwinScript"></picture></p>
 
-<p align="center">Convert, read and learn Chinese on your Mac: both scripts, twelve romanizations and a full Chinese–English dictionary.</p>
+<p align="center">Convert, read and learn Chinese on your Mac: both scripts, ten reading systems and a full Chinese–English dictionary.</p>
 
 <p align="center">
   <a href="https://github.com/eabrodie74/TwinScript/releases/latest"><b>⬇︎ Download TwinScript for Mac</b></a>
@@ -9,7 +9,7 @@
 
 ![TwinScript Home](docs/images/home-screen.png)
 
-TwinScript converts Chinese between Traditional and Simplified, and writes it in Pinyin, Zhuyin, Jyutping, Tâi-lô, Hakka and seven other romanizations. It works on documents (keeping their formatting), file and folder names, song tags and lyrics, the clipboard, web pages in Chrome and Safari, and pictures. It also has an offline Chinese–English dictionary, a reader that puts the reading over every word, a study list with flashcards and drills, and translation between English and Chinese.
+TwinScript converts Chinese between Traditional and Simplified, and writes its readings in Pinyin, Zhuyin, Jyutping, Tâi-lô, Hakka Pinyin and five other systems. It works on documents (keeping their formatting), file and folder names, song tags and lyrics, the clipboard, web pages in Chrome and Safari, and pictures. It also has an offline Chinese–English dictionary, a reader that puts the reading over every word, a study list with flashcards and drills, and translation between English and Chinese.
 
 ## Contents
 
