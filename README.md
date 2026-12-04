@@ -1,8 +1,6 @@
-<p align="center"><picture><source srcset="docs/images/logo-dark.png" media="(prefers-color-scheme: dark)"><img src="docs/images/logo.png" width="128" alt="TwinScript logo"></picture></p>
+<p align="center"><picture><source srcset="docs/images/wordmark-dark.png" media="(prefers-color-scheme: dark)"><img src="docs/images/wordmark.png" width="307" alt="TwinScript"></picture></p>
 
-<h1 align="center">TwinScript</h1>
-
-<p align="center">Traditional and Simplified Chinese, twelve romanizations, a full Chinese–English dictionary and translation, for the Mac.</p>
+<p align="center">Convert, read and learn Chinese on your Mac: both scripts, twelve romanizations and a full Chinese–English dictionary.</p>
 
 <p align="center">
   <a href="https://github.com/eabrodie74/TwinScript/releases/latest"><b>⬇︎ Download TwinScript for Mac</b></a>
