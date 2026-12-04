@@ -1,5 +1,18 @@
 # Changelog
 
+## 1.7 (December 2026)
+
+- **A Dictionary that finds what you mean.** Type English, characters in either script, or pinyin, Zhuyin, Jyutping, Tâi-lô or Hakka, with tones or without: TwinScript works out which, and the results come as cards grouped by language, the everyday words first. ⌘F goes straight to the search.
+- **Entries fit on a screen.** Meanings sit in tabs, and examples, origins, parts and related words are tabs below them. Each language has one reading, with Mandarin's pinyin and Zhuyin together. Words a language doesn't use are marked, with what it says instead, and words that are literary, dated, colloquial or slang say so.
+- **Examples as you scroll:** every example sentence a word has, loading as you reach the end.
+- **The Dictionary as a book, in eleven orders:** pinyin, radical, Zhuyin, strokes, Jyutping, English, Tâi-lô, Hakka, and HSK, TOCFL or TBCL levels. Browse opens it.
+- **Look-ups on Home as you type.** Type a word and its matches appear under the box, a few from each language; click one to open it, or press Return as before.
+- **Study in the sidebar:** your week shows as a small graph under Study List, and a click starts your review.
+- **A companion** for the corner of the window shares tips, the word of the day and words waiting for review. Pick one in Settings › Appearance.
+- **Fonts and Plugins are in Settings now.** 638 font families, your own folders as font sources, and a Glyphs filter.
+- **Chat settings start with the language** (Mandarin, Cantonese, Taiwanese or Hakka) and show only the settings it has; Update Defaults makes a chat's settings your defaults.
+- Buttons, pop-up menus and text fields share one height and look.
+
 ## 1.6 (November 2026)
 
 - **A Chinese font manager.** Fonts has its own page now, with a sidebar of what's downloaded, what's in macOS, your favourites, updates, your own collections, and every maker.

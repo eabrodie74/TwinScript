@@ -31,6 +31,7 @@ TwinScript converts Chinese between Traditional and Simplified, and writes it in
 
 ### Home
 - **One box for anything you type, paste or drop:** Chinese in both scripts with its readings and words, English looked up or translated. Each is kept as a chat in the sidebar; pin chats or gather them into projects.
+- **Look-ups as you type:** a word's dictionary matches appear under the box, a few from each language, before you press Return.
 - **Translation between English and Chinese**, by macOS on your Mac, or by Claude, ChatGPT or Gemini if you connect one (Settings › Translation). The readings shown are always TwinScript's own.
 - **Drop files and folders** to get the jobs that fit them: convert, fix song tags, find lyrics, rename, with Undo.
 - **⌘K** opens one box to go to any page, run any action or look up a word; **⌃⌥⌘K** opens it over any app, to convert the selected text or rename the selected Finder items.
@@ -61,20 +62,20 @@ TwinScript converts Chinese between Traditional and Simplified, and writes it in
 ### Learn
 <img src="docs/images/dictionary-page.png" alt="Dictionary">
 
-- **Dictionary:** CC-CEDICT, Wiktionary, the Ministry of Education's Revised Mandarin Dictionary and idioms, CC-Canto, NAER technical terms, Wikipedia names and Wikidata. Readings in Mandarin, Cantonese, Taiwanese and Hakka, with sound. Stroke-order animation, example sentences, how each character is built, and filters by radical, strokes and HSK, TOCFL or TBCL level. Draw a character, or pick its parts, to find it. **English–Chinese** too: look up an English word for its Mandarin, Cantonese, Taiwanese and Hakka. Search by sound in any of them, or by pattern (天?地?). Browse it **as a book**, page by page, in six arrangements (pinyin, radical, Zhuyin, strokes, Cantonese–English, English–Chinese), with bookmarks; see each character's **parts** as a tree; keep **notes** on any word. **Listen** in every language: the Ministry of Education's Taiwanese recordings, the Hakka Affairs Council's Hakka recordings, and Mac voices that say exactly the reading shown, in Taiwan's or the mainland's standard (Settings › Speech, Settings › Romanization). If a reading is ever wrong, **correct it yourself** with ✎: your reading is used everywhere, the voices included.
+- **Dictionary:** CC-CEDICT, Wiktionary, the Ministry of Education's Revised Mandarin Dictionary and idioms, CC-Canto, NAER technical terms, Wikipedia names and Wikidata. Readings in Mandarin, Cantonese, Taiwanese and Hakka, with sound. Stroke-order animation, example sentences, how each character is built, and filters by radical, strokes and HSK, TOCFL or TBCL level. Draw a character, or pick its parts, to find it. **English–Chinese** too: look up an English word for its Mandarin, Cantonese, Taiwanese and Hakka. Search by sound in any of them, or by pattern (天?地?). Browse it **as a book**, page by page, in eleven orders (pinyin, radical, Zhuyin, strokes, Jyutping, English, Tâi-lô, Hakka, and HSK, TOCFL or TBCL levels), with bookmarks; see each character's **parts** as a tree; keep **notes** on any word. **Listen** in every language: the Ministry of Education's Taiwanese recordings, the Hakka Affairs Council's Hakka recordings, and Mac voices that say exactly the reading shown, in Taiwan's or the mainland's standard (Settings › Speech, Settings › Romanization). If a reading is ever wrong, **correct it yourself** with ✎: your reading is used everywhere, the voices included.
 - **Look up anywhere:** press ⌃⌥⌘L and drag over Chinese anywhere on screen, even in pictures and videos; or select Chinese in any app and choose **Services › Look Up in TwinScript**, or ⌥-click a word in a TwinScript preview.
 - **Reader:** paste or open any text, a web page (just the article) or an EPUB book, chapter by chapter, to see the reading over every word (Zhuyin goes beside each character, the Taiwanese way). Hover for the meaning, underline words by learner level, read it aloud, and save it as a PDF.
 
 <img src="docs/images/reader-page.png" alt="Reader with readings over every word">
 
-- **Study List:** star words anywhere. Review them as flashcards with spaced repetition, practise writing them stroke by stroke, drill listening, pinyin and tones toward a daily goal, or export them to Anki. **Progress** shows the days you studied, how your list has grown and your hardest words.
+- **Study List:** star words anywhere. Review them as flashcards with spaced repetition, practise writing them stroke by stroke, drill listening, pinyin and tones toward a daily goal, or export them to Anki. Your week shows as a small graph under Study List in the sidebar, and **Progress** shows the days you studied, how your list has grown and your hardest words.
 
 ### Everywhere else
 - **Finder right-click menu:** convert documents, rename items and convert song tags without opening a window.
 - **Clipboard:** keyboard shortcuts, or convert everything you copy automatically.
 - **Watch folders:** new files that land in a folder are converted on their own.
 - **Sync between your Macs:** your Study List, notes, bookmarks and word lists, through iCloud Drive or a folder you choose (Settings › General).
-- **586 Chinese fonts to download** (Settings › Fonts: a font manager with favourites, collections, turning fonts on and off, and comparing), many in every weight from Thin to Black: sans and serif, kai, calligraphy and seal script, handwriting and brush, brand fonts, old print, Hong Kong forms, artistic display faces, coding fonts and pixel fonts, each with its licence, for every app on your Mac.
+- **638 Chinese font families to download** (Settings › Fonts: a font manager with favourites, collections, turning fonts on and off, and comparing), many in every weight from Thin to Black: sans and serif, kai, calligraphy and seal script, handwriting and brush, brand fonts, old print, Hong Kong forms, artistic display faces, coding fonts and pixel fonts, each with its licence, for every app on your Mac.
 - **Interface in English, 繁體中文 or 简体中文** (Settings › General).
 
 <img src="docs/images/study-page-traditional.png" alt="Study List, with the interface in Traditional Chinese">
@@ -83,7 +84,7 @@ TwinScript converts Chinese between Traditional and Simplified, and writes it in
 
 ## Install
 
-1. Download **TwinScript-1.6.pkg** from the [latest release](https://github.com/eabrodie74/TwinScript/releases/latest).
+1. Download **TwinScript-1.7.pkg** from the [latest release](https://github.com/eabrodie74/TwinScript/releases/latest).
 2. Open it and follow the installer. It's signed and notarized by Apple, so macOS opens it without warnings.
    - Under **Customize** you can untick **Fonts for rare characters**: Jigmo and Plangothic, about 100 MB, installed into `/Library/Fonts` so every app on your Mac can show characters macOS has no font for. TwinScript itself works without them.
 3. Open **TwinScript** from Applications. A short welcome tour shows the main features. You can open it again any time from **Help › Welcome Tour**.
