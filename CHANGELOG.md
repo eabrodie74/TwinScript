@@ -1,5 +1,13 @@
 # Changelog
 
+## 1.8 (December 2026)
+
+- **Chinese in its own forms.** Chinese now shows in Songti TC for Traditional and Songti SC for Simplified, the Mac's own Ming fonts, in Taiwan's and the mainland's standard forms. Jigmo, which draws characters the Japanese way (次, 冷, 令, 角), now only fills in rare characters.
+- **Your font everywhere, at once.** The Traditional and Simplified fonts in Settings › Fonts are used on Home, in chats, the Dictionary, the Reader and Study, and a new choice shows straight away. Fonts you keep in TwinScript only work on every page too, and the menus list Chinese fonts only.
+- **The Dictionary's headword in your font.** Click a character to watch it drawn stroke by stroke, or the round button to draw them all.
+- **A Software Update window** says what's new, how big the download is and how it's going, with Skip This Version, Remind Me Later and Install Update. The note at the foot of Home looks again when you come back to TwinScript.
+- The Study graph's days are in the interface's language, and the logo and name at the foot of the sidebar are tidier.
+
 ## 1.7 (December 2026)
 
 - **A Dictionary that finds what you mean.** Type English, characters in either script, or pinyin, Zhuyin, Jyutping, Tâi-lô or Hakka, with tones or without: TwinScript works out which, and the results come as cards grouped by language, the everyday words first. ⌘F goes straight to the search.
