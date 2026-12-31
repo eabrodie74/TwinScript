@@ -128,8 +128,8 @@
      "sha256": "4e4fd0cc80f7bf1fac2c91076081ced7b06c596e442be00388389ffa43df0d6c",
      "comic": {
       "path": "taiwan-street-food/stinky-tofu.comic",
-      "bytes": 8060032,
-      "sha256": "e4d9517e67553b9aa10ca6517098d3f6297b98918815127b4bc49983600b3394"
+      "bytes": 7993252,
+      "sha256": "346bf1359d63321eb48f836f7128e49533be26549befe9f66d5788eeb041b4c4"
      }
     },
     {
@@ -145,12 +145,12 @@
       "dessert"
      ],
      "path": "taiwan-street-food/shaved-ice.json",
-     "bytes": 21615,
-     "sha256": "56cbb9efabfae38ba1a1693e7e3385ea83a28e145cb80789162f34924f693f37",
+     "bytes": 29802,
+     "sha256": "dba9c28b5d494fa08e30697d2fac7c7918b444c309294b9766f734cb942f3ab4",
      "comic": {
       "path": "taiwan-street-food/shaved-ice.comic",
-      "bytes": 8643280,
-      "sha256": "75066f6dccead5e644196081c82ec2cdadb514845a3021a3f27b29b0e897ece5"
+      "bytes": 18970156,
+      "sha256": "78008a39ebbf6d9b8f1879d747f70110c5725e76edbb6a8307d68b95f0262cb4"
      }
     },
     {
@@ -171,8 +171,8 @@
      "sha256": "cdbed562813a8c2c8591e044d49eddad690b6b155652b18fcfae16634cfb7345",
      "comic": {
       "path": "taiwan-street-food/bitter-tea.comic",
-      "bytes": 6775852,
-      "sha256": "cad8922a95b02e8fc328b59bc0c21bc204ba125ab84ff9d05f8ea813a71f3cbc"
+      "bytes": 6193232,
+      "sha256": "3fcf01e3a77ed574d31be8fd1c713cfbda9deb45366d4b0bdbfe5361e3a3bd72"
      }
     },
     {
@@ -192,8 +192,8 @@
      "sha256": "b63f30dcf30b1dfe03ab32b06598486d7d78ac0685f783a87788663072e17e6f",
      "comic": {
       "path": "taiwan-street-food/douhua.comic",
-      "bytes": 10535000,
-      "sha256": "ee33ec38ff34f95152df361b02b3be8226836524816b314f23fbee1d8e4b980c"
+      "bytes": 10691292,
+      "sha256": "34344eaff048adbb5ee5364b09765fef6f7d57be8ca034f9b8b3de84b7809883"
      }
     },
     {
@@ -213,8 +213,8 @@
      "sha256": "b8ad6ebdf3e877be70b8d0a38e98e59132e3a68db2fdab62f44ebfdf4ed0651b",
      "comic": {
       "path": "taiwan-street-food/savory-soy-milk.comic",
-      "bytes": 7334628,
-      "sha256": "68734d0c93d8a9ea2f1f3228e9384510e70342381a2221fee653350fcf80edc6"
+      "bytes": 6445680,
+      "sha256": "4866b79d275b631034543ff59f25c18be7a7ed11930b9163db63d93c3a15111e"
      }
     },
     {
@@ -235,8 +235,8 @@
      "sha256": "36238a8cacd733f91d39d4e623296e27b4de3217fb0e4f3ae8735d4ca5fbce14",
      "comic": {
       "path": "taiwan-street-food/oyster-pancake.comic",
-      "bytes": 7579476,
-      "sha256": "85432fddd1d8c0d15aa9537e52a4abceb4da72a0b68e9f29f063b41068d13e7b"
+      "bytes": 6760684,
+      "sha256": "6cec4fe6e8127c3877e33f386d55e07be8fa9081e1885c7db8ae93007e773f5b"
      }
     },
     {
@@ -256,8 +256,8 @@
      "sha256": "aaafb181ac0f5e0f703803c18a793e22abfbc94a15e401945e3054ac40a2d098",
      "comic": {
       "path": "taiwan-street-food/beef-noodle-soup.comic",
-      "bytes": 8437676,
-      "sha256": "efa5b9aa297a328caf581e5f2ffb2a30256a80a98d1d1ac09664d7326f376404"
+      "bytes": 8110492,
+      "sha256": "40d98d48d27ed626e6305fe3def0e740e0f64b4c9697bbad00c21e2062ff4d7b"
      }
     },
     {
@@ -278,8 +278,8 @@
      "sha256": "c17eb161c8d98365fafc3fd9977ff90a460cf64ce6853261c815101293e05f28",
      "comic": {
       "path": "taiwan-street-food/phoenix-leg.comic",
-      "bytes": 7280728,
-      "sha256": "e1ab806ef22a35d0b7c38a8cdcd7a25cb648da04950793c142c77e55b224d920"
+      "bytes": 6743840,
+      "sha256": "dfa8a2ae859bdc17c1db2c6d0a6addc075f76bf467ee3ed1ef310a74fcd9e2e7"
      }
     },
     {
@@ -299,8 +299,8 @@
      "sha256": "ca1c8a3ea1ecc92d24d5c9ab6490ea510698b8def5bdef97133dabfa5ca7618b",
      "comic": {
       "path": "taiwan-street-food/zongzi.comic",
-      "bytes": 8395392,
-      "sha256": "2931f0085950f6846e5aaac9f6c8dee74eef664628eaa79de0f1fe5ff303deb0"
+      "bytes": 7980252,
+      "sha256": "58dd890efeb6cb233fe4eab088504d496b0ff911b47e5ca041441beb6ecdb45f"
      }
     },
     {
@@ -320,8 +320,8 @@
      "sha256": "18bad2b079b7f5b762d656ea47642bad4ae9dc13e9b62cd9e3baf71653ed4e76",
      "comic": {
       "path": "taiwan-street-food/dan-bing.comic",
-      "bytes": 7320024,
-      "sha256": "369f609a535c2c2d1be1f016ae6d494e32b476a2754bc53483a37ac07074a290"
+      "bytes": 6952016,
+      "sha256": "3d8e114ca4bc4651fd4e943a456780bcc9c77589606c1a8faef4ae1242c3cd7e"
      }
     },
     {
@@ -341,8 +341,8 @@
      "sha256": "f74fdb79bb71f0bf563b980a0383c5f40428b16267791ad0fa25b8420e58745c",
      "comic": {
       "path": "taiwan-street-food/cong-you-bing.comic",
-      "bytes": 7728836,
-      "sha256": "6ef3eca5a46baf410b898affa323c12e8d435630312c460a9b1401d487821a2f"
+      "bytes": 7490292,
+      "sha256": "b7d083629b37df307b96d64df969743ad88be88d48dd0969c1312c6e72f1bd8c"
      }
     },
     {
@@ -363,8 +363,8 @@
      "sha256": "b44625b8c1a09f47b2a95e4fa2ca3607cd024179fabdc96c973c77c5ea3bed3a",
      "comic": {
       "path": "taiwan-street-food/mini-convo-library.comic",
-      "bytes": 16101672,
-      "sha256": "b9255d359db0c48c6947d2e6142131977ddb1555ff8ec040ba35bea82890dd97"
+      "bytes": 15553960,
+      "sha256": "eebc17b2b9da77770de30bb4b4f92f047db341c1c5d94bbc7391b73afef6819a"
      }
     },
     {
@@ -383,8 +383,8 @@
      "sha256": "1ee8b3de326a96e88044e4b1f6a56857362b1b2791f55869f65b6e0f290c3b83",
      "comic": {
       "path": "taiwan-street-food/steamed-stinky-tofu.comic",
-      "bytes": 7431492,
-      "sha256": "4d3a2ba27359b7afcb287aa2f9688db5bc42bd3b87aaca5e5627c4fefa32582f"
+      "bytes": 7107120,
+      "sha256": "b2cb2b6ca6846d17e165ed66c2c754001b0e06461a2e53e40ddc0c0bc126a17b"
      }
     },
     {
@@ -401,12 +401,12 @@
       "hong-kong"
      ],
      "path": "taiwan-street-food/dim-sum.json",
-     "bytes": 10672,
-     "sha256": "1c94507c1d9fdf317d62b16e5168afc9bb8615ba5779cb7056150dbd222a678c",
+     "bytes": 18792,
+     "sha256": "c7ba6625df0437dae31103fbe85d618a97e2ab7fe0b756ef91203fd6c4cd2d75",
      "comic": {
       "path": "taiwan-street-food/dim-sum.comic",
-      "bytes": 13247084,
-      "sha256": "26fdea99061e7e6038c52e4a8834721a212b1601cb471c124c8ebbacb12dce47"
+      "bytes": 26312768,
+      "sha256": "053203eb99b9768f7bdd553283cf7887cbcccddc796c9d8cdf6d7fea604ac29d"
      }
     },
     {
@@ -425,8 +425,8 @@
      "sha256": "ebd3c01ac605293bc3eba69c5bd7eeccdf5ede0c2cfe382d341c3f6800769b6b",
      "comic": {
       "path": "taiwan-street-food/bubble-tea.comic",
-      "bytes": 11635264,
-      "sha256": "fe02c7fd2f15d260bc94151e0d1b2dfb1e4ba186f4668bf8b479ce6b53c47c17"
+      "bytes": 11553064,
+      "sha256": "7edac8a76f465e0a61b5bb5e58ddf832e672b1e3f2c44deb6c23579cb89760a2"
      }
     },
     {
@@ -448,8 +448,8 @@
      "sha256": "ea00bb4616f21c88db15a69cf9025afcef60dc9b9a3dd45c91aa3ae31bb1d40c",
      "comic": {
       "path": "taiwan-street-food/hong-kong-cafe.comic",
-      "bytes": 10788028,
-      "sha256": "f595f313f3ca739d177dc5c279cd58e9234c987e7db1bdef827cb159a35251ae"
+      "bytes": 10698128,
+      "sha256": "6c3b565c59c699b991273d449d962990b234db3a071b081d6acf535c91944d25"
      }
     }
    ]

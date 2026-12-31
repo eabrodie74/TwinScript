@@ -1,6 +1,6 @@
 # Study library
 
-Lessons for [TwinScript](https://github.com/eabrodie74/TwinScript). In the app, choose the ones you want in **Settings › Study Library**; they open from **Lessons** in the sidebar. Each one is a comic: the people talk to you, and you choose what to say.
+Lessons for [TwinScript](https://github.com/eabrodie74/TwinScript). In the app, open **Lessons** in the sidebar and add the ones you want. Each one is a comic: the people talk to you, and you choose what to say.
 
 ## Eating in Taiwan 台灣美食
 
