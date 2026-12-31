@@ -1,0 +1,132 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>TwinScript for Mac</title>
+<meta name="description" content="Convert, read and learn Chinese on your Mac: both scripts, ten reading systems and a full Chinese–English dictionary.">
+<link rel="icon" href="images/logo.png" media="(prefers-color-scheme: light)">
+<link rel="icon" href="images/logo-dark.png" media="(prefers-color-scheme: dark)">
+<meta property="og:type" content="website">
+<meta property="og:title" content="TwinScript for Mac">
+<meta property="og:description" content="Convert, read and learn Chinese on your Mac: both scripts, ten reading systems and a full Chinese–English dictionary. Free.">
+<meta property="og:image" content="https://eabrodie74.github.io/TwinScript/images/social-card.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="TwinScript: its logo, a red brushstroke chevron over a black one, beside the app's Home screen">
+<meta property="og:url" content="https://eabrodie74.github.io/TwinScript/">
+<meta name="twitter:card" content="summary_large_image">
+<style>
+:root { --ink: #1d1d1f; --sub: #6e6e73; --bg: #fbfbfd; --card: #fff; --line: rgba(0,0,0,.08); --trad: #c0392b; --simp: #2b5fa8; --roman: #1f7a4d; }
+@media (prefers-color-scheme: dark) { :root { --ink: #f5f5f7; --sub: #a1a1a6; --bg: #111113; --card: #1c1c1f; --line: rgba(255,255,255,.1); --trad: #ff6b5a; --simp: #7aa7ff; --roman: #62d394; } }
+* { box-sizing: border-box; }
+body { margin: 0; background: var(--bg); color: var(--ink); font: 17px/1.55 -apple-system, BlinkMacSystemFont, "PingFang TC", "Helvetica Neue", sans-serif; -webkit-font-smoothing: antialiased; }
+.wrap { max-width: 1080px; margin: 0 auto; padding: 0 20px; }
+header.wrap { text-align: center; padding: 72px 20px 40px; }
+header img.icon { width: 148px; height: 148px; }
+h1 { font-size: 52px; letter-spacing: -.02em; margin: 14px 0 6px; }
+.lead { color: var(--sub); font-size: 19px; max-width: 680px; margin: 14px auto 28px; }
+.btn { display: inline-block; background: #0071e3; color: #fff; text-decoration: none; font-weight: 600; padding: 13px 26px; border-radius: 980px; font-size: 17px; }
+.btn:hover { background: #0077ed; }
+.meta { color: var(--sub); font-size: 13px; margin-top: 12px; }
+.shot { width: 100%; border-radius: 12px; box-shadow: 0 20px 60px rgba(0,0,0,.22); display: block; margin: 0 auto; }
+.caption { font-size: 15px; margin-top: 18px; }
+section.wrap { padding: 80px 20px 0; }
+h2 { font-size: 32px; letter-spacing: -.01em; margin: 0 0 8px; text-align: center; }
+.sub { color: var(--sub); text-align: center; margin: 0 auto 28px; max-width: 640px; }
+.grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 14px; }
+.card { background: var(--card); border: 1px solid var(--line); border-radius: 16px; padding: 20px 22px; }
+.card h3 { margin: 0 0 6px; font-size: 18px; }
+.card p { margin: 0; color: var(--sub); font-size: 15px; }
+.two { display: grid; grid-template-columns: 1fr 1fr; gap: 18px; }
+.two img { width: 100%; border-radius: 12px; box-shadow: 0 10px 30px rgba(0,0,0,.2); }
+.steps { counter-reset: s; list-style: none; padding: 0; max-width: 720px; margin: 0 auto; }
+.steps li { counter-increment: s; background: var(--card); border: 1px solid var(--line); border-radius: 14px; padding: 16px 20px 16px 62px; margin-bottom: 10px; position: relative; }
+.steps li::before { content: counter(s); position: absolute; left: 20px; top: 15px; width: 28px; height: 28px; border-radius: 50%; background: #0071e3; color: #fff; font-weight: 700; text-align: center; line-height: 28px; font-size: 14px; }
+footer.wrap { color: var(--sub); font-size: 13px; text-align: center; padding: 72px 20px 40px; }
+footer a, .sub a { color: inherit; }
+@media (max-width: 720px) { h1 { font-size: 40px; } .two { grid-template-columns: 1fr; } header.wrap { padding-top: 48px; } section.wrap { padding-top: 56px; } }
+</style>
+</head>
+<body>
+<header class="wrap">
+  <picture><source srcset="images/logo-dark.png" media="(prefers-color-scheme: dark)"><img class="icon" src="images/logo.png" alt=""></picture>
+  <h1>TwinScript</h1>
+  <p class="lead">Convert, read and learn Chinese on your Mac, in both scripts and ten reading systems, with a full Chinese–English dictionary: for documents, file names, music, web pages and everything you copy.</p>
+  <a class="btn" href="https://github.com/eabrodie74/TwinScript/releases/latest">Download for Mac</a>
+  <div class="meta">Free · macOS 14 or later · Apple silicon · signed and notarized by Apple</div>
+</header>
+
+<div class="wrap"><img class="shot" src="images/home-screen.png" alt="TwinScript Home"></div>
+<p class="sub caption wrap">Home: one box for anything you type, paste or drop, here a sentence with its readings, its translation and its words, kept as a chat. <b>⌘K</b> goes to any page, runs any action or looks up a word; <b>⌃⌥⌘K</b> opens it over any app.</p>
+
+<section class="wrap">
+  <h2>Convert anything with Chinese in it</h2>
+  <p class="sub">Words, not just characters: <span translate="no">头发</span> becomes <span translate="no">頭髮</span> and <span translate="no">发展</span> becomes <span translate="no">發展</span>, in Taiwan or Hong Kong style.</p>
+  <div class="grid">
+    <div class="card"><h3>Documents</h3><p>Word, Excel, PowerPoint, OpenDocument, EPUB, RTF and PDF keep their formatting. Text in any old encoding is read automatically.</p></div>
+    <div class="card"><h3>File and folder names</h3><p>Preview every new name. ⌘Z undoes a rename, and renaming back from Pinyin gives the characters back.</p></div>
+    <div class="card"><h3>Music</h3><p>MP3, M4A, FLAC, APE and Ogg tags and lyrics, your Apple Music library, pinyin sort names, and lyrics from six sources that play along with the song.</p></div>
+    <div class="card"><h3>Pictures and scans</h3><p>Text in images and scanned PDFs is read on your Mac and saved as converted text.</p></div>
+    <div class="card"><h3>Ten reading systems</h3><p>Pinyin, Zhuyin, Tongyong, Wade-Giles, Jyutping, Yale, Sidney Lau, Tâi-lô, POJ and Hakka Pinyin, above, below or beside the characters.</p></div>
+    <div class="card"><h3>Everywhere</h3><p>Finder's right-click menu, keyboard shortcuts, automatic clipboard conversion, watch folders, and sync between your Macs.</p></div>
+  </div>
+</section>
+
+<section class="wrap">
+  <h2>Learn as you read</h2>
+  <p class="sub">An offline dictionary with readings in Mandarin, Cantonese, Taiwanese and Hakka, stroke order and example sentences, and a reader with the reading over every word, for any text, web page or EPUB book.</p>
+  <div class="two">
+    <img src="images/dictionary-page.png" alt="Dictionary">
+    <img src="images/reader-page.png" alt="Reader with readings over every word">
+  </div>
+  <div class="grid" style="margin-top:18px">
+    <div class="card"><h3>Look up anywhere</h3><p>Select Chinese in any app and press ⌃⌥⌘D, or press ⌃⌥⌘L and drag over it anywhere on screen, even in pictures and videos.</p></div>
+    <div class="card"><h3>The Dictionary as a book</h3><p>Turn its pages, keep bookmarks and notes, and see how each character is built from its parts.</p></div>
+    <div class="card"><h3>Study List</h3><p>Flashcards with spaced repetition, stroke-by-stroke writing practice, drills for listening, pinyin, Jyutping and tones, speaking practice tone by tone (beta), a round of this week's mistakes, and a Progress page.</p></div>
+    <div class="card"><h3>Lessons</h3><p>Comics you talk to: order food in Taiwan from 16 vendors and cafés, in spoken Taiwanese Mandarin, and choose what to say.</p></div>
+    <div class="card"><h3>Notebooks</h3><p>Markdown pages formatted as you type, on lined, grid or Cornell paper in a tint of each notebook's colour, with words linked to the Dictionary.</p></div>
+  </div>
+</section>
+
+<section class="wrap">
+  <h2>In English, <span translate="no">繁體中文</span> or <span translate="no">简体中文</span></h2>
+  <p class="sub">The whole app, including Help, comes in three languages. Choose one in Settings › General.</p>
+  <img class="shot" src="images/study-page-traditional.png" alt="Study List, with the interface in Traditional Chinese">
+</section>
+
+<section class="wrap">
+  <h2>638 Chinese font families</h2>
+  <p class="sub">Sans and serif, kai, calligraphy and seal script, handwriting, display and pixel fonts, many in every weight, each with its licence. Download them for every app on your Mac in Settings › Fonts, with favourites, collections and side-by-side comparing.</p>
+  <img class="shot" src="images/fonts-page.png" alt="Settings › Fonts, showing calligraphy fonts">
+</section>
+
+<section class="wrap">
+  <h2>On the web, too</h2>
+  <p class="sub">Extensions for Safari and Chrome (also Brave, Edge, Arc and Vivaldi), working through TwinScript on your Mac.</p>
+  <div class="grid">
+    <div class="card"><h3>Convert pages</h3><p>To Traditional or Simplified, with or without the reading over every word.</p></div>
+    <div class="card"><h3>Meanings on hover</h3><p>Show the reading and meaning only when you point at a word, and underline words by learner level.</p></div>
+    <div class="card"><h3>Save words</h3><p>⌥-click a word to open it in TwinScript, or add it to your Study List.</p></div>
+  </div>
+</section>
+
+<section class="wrap">
+  <h2>Install</h2>
+  <ol class="steps">
+    <li>Download <b>TwinScript-1.0.pkg</b> from the <a href="https://github.com/eabrodie74/TwinScript/releases/latest">latest release</a>.</li>
+    <li>Open it and follow the installer. Under Customize you can untick the optional fonts for rare characters.</li>
+    <li>Open TwinScript from Applications. The welcome tour shows you around.</li>
+    <li>Optional: get the Dictionary's extras in Settings › Plugins, and set up the browser extension (see the <a href="https://github.com/eabrodie74/TwinScript#chrome-and-safari">guide</a>).</li>
+  </ol>
+</section>
+
+<footer class="wrap">
+  Everything runs on your Mac. No accounts, no tracking.<br>
+  <a href="https://github.com/eabrodie74/TwinScript#readme">Documentation</a> ·
+  <a href="https://github.com/eabrodie74/TwinScript/blob/main/THIRD-PARTY-NOTICES.md">Credits and licenses</a> ·
+  <a href="https://github.com/eabrodie74/TwinScript/issues">Report a problem</a><br><br>
+  © 2026 Evan Brodie
+</footer>
+</body>
+</html>

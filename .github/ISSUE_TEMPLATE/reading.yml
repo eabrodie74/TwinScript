@@ -1,0 +1,73 @@
+name: Wrong reading
+description: TwinScript reads a word or character wrongly (Mandarin, Cantonese, Taiwanese or Hakka)
+title: "Reading: "
+labels: ["reading"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thank you. Every report is checked against the standard dictionaries and example sentences before anything changes, and you'll get a reply either way: fixed in which data update, or why TwinScript keeps its reading.
+        If you came here from TwinScript's correction dialog, the fields below are already filled in: check them and press **Submit new issue**.
+  - type: input
+    id: word
+    attributes:
+      label: Word
+      description: The characters, as they appeared.
+      placeholder: 便宜
+    validations:
+      required: true
+  - type: input
+    id: language
+    attributes:
+      label: Language
+      description: "Mandarin (both), Mandarin (Taiwan's standard), Mandarin (the mainland's), Cantonese, Taiwanese, Hakka (Sixian), Hakka (Hailu) or Hakka (another accent: say which)"
+      placeholder: Mandarin (both)
+    validations:
+      required: true
+  - type: dropdown
+    id: kind
+    attributes:
+      label: What's wrong
+      options:
+        - The reading shown (a syllable or tone)
+        - How it's said when spoken (the tone changes)
+        - The audio that plays
+        - No audio plays
+        - Something else (say below)
+    validations:
+      required: true
+  - type: dropdown
+    id: unit
+    attributes:
+      label: It's about
+      options:
+        - A character
+        - A word
+        - A phrase or idiom
+        - A sentence
+  - type: input
+    id: shown
+    attributes:
+      label: TwinScript's reading
+      placeholder: biàn yí
+  - type: input
+    id: correct
+    attributes:
+      label: The right reading
+      description: Leave empty if the reading is right and only the audio is wrong.
+      placeholder: pián yi
+  - type: textarea
+    id: context
+    attributes:
+      label: Where you saw it
+      description: The sentence or phrase, if the word reads differently elsewhere (这个很便宜 — but 方便 is fine).
+  - type: textarea
+    id: source
+    attributes:
+      label: How you know
+      description: A dictionary (which one), your own speech (which region), a teacher… This helps decide quickly; regional readings are welcome, say where they're used.
+  - type: input
+    id: version
+    attributes:
+      label: TwinScript version
+      placeholder: "1.4.4 (191)"

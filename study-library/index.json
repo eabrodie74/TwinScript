@@ -1,0 +1,458 @@
+{
+ "format": 1,
+ "tags": [
+  {
+   "id": "taiwan",
+   "name": "Taiwan",
+   "zh-Hant": "台灣",
+   "zh-Hans": "台湾"
+  },
+  {
+   "id": "food",
+   "name": "Food",
+   "zh-Hant": "美食",
+   "zh-Hans": "美食"
+  },
+  {
+   "id": "ordering",
+   "name": "Ordering",
+   "zh-Hant": "點餐",
+   "zh-Hans": "点餐"
+  },
+  {
+   "id": "night-market",
+   "name": "Night market",
+   "zh-Hant": "夜市",
+   "zh-Hans": "夜市"
+  },
+  {
+   "id": "breakfast",
+   "name": "Breakfast",
+   "zh-Hant": "早餐",
+   "zh-Hans": "早餐"
+  },
+  {
+   "id": "dessert",
+   "name": "Dessert",
+   "zh-Hant": "甜點",
+   "zh-Hans": "甜点"
+  },
+  {
+   "id": "drinks",
+   "name": "Drinks",
+   "zh-Hant": "飲料",
+   "zh-Hans": "饮料"
+  },
+  {
+   "id": "noodles",
+   "name": "Noodles",
+   "zh-Hant": "麵食",
+   "zh-Hans": "面食"
+  },
+  {
+   "id": "seafood",
+   "name": "Seafood",
+   "zh-Hant": "海鮮",
+   "zh-Hans": "海鲜"
+  },
+  {
+   "id": "health",
+   "name": "Health",
+   "zh-Hant": "養生",
+   "zh-Hans": "养生"
+  },
+  {
+   "id": "holidays",
+   "name": "Holidays",
+   "zh-Hant": "節日",
+   "zh-Hans": "节日"
+  },
+  {
+   "id": "everyday",
+   "name": "Everyday",
+   "zh-Hant": "日常對話",
+   "zh-Hans": "日常对话"
+  },
+  {
+   "id": "restaurant",
+   "name": "Restaurant",
+   "zh-Hant": "餐廳",
+   "zh-Hans": "餐厅"
+  },
+  {
+   "id": "coffee",
+   "name": "Coffee",
+   "zh-Hant": "咖啡",
+   "zh-Hans": "咖啡"
+  },
+  {
+   "id": "hong-kong",
+   "name": "Hong Kong",
+   "zh-Hant": "香港",
+   "zh-Hans": "香港"
+  },
+  {
+   "id": "paying",
+   "name": "Paying",
+   "zh-Hant": "付錢",
+   "zh-Hans": "付钱"
+  },
+  {
+   "id": "small-talk",
+   "name": "Small talk",
+   "zh-Hant": "聊天",
+   "zh-Hans": "聊天"
+  }
+ ],
+ "sets": [
+  {
+   "id": "taiwan-street-food",
+   "name": "Eating in Taiwan",
+   "zh-Hant": "台灣美食",
+   "zh-Hans": "台湾美食",
+   "lessons": [
+    {
+     "id": "stinky-tofu",
+     "n": 1,
+     "name": "Fried stinky tofu",
+     "han": "炸臭豆腐",
+     "py": "zhà chòu dòufu",
+     "tags": [
+      "taiwan",
+      "food",
+      "ordering",
+      "night-market"
+     ],
+     "path": "taiwan-street-food/stinky-tofu.json",
+     "bytes": 10372,
+     "sha256": "4e4fd0cc80f7bf1fac2c91076081ced7b06c596e442be00388389ffa43df0d6c",
+     "comic": {
+      "path": "taiwan-street-food/stinky-tofu.comic",
+      "bytes": 8060032,
+      "sha256": "e4d9517e67553b9aa10ca6517098d3f6297b98918815127b4bc49983600b3394"
+     }
+    },
+    {
+     "id": "shaved-ice",
+     "n": 2,
+     "name": "Shaved ice",
+     "han": "剉冰",
+     "py": "cuòbīng",
+     "tags": [
+      "taiwan",
+      "food",
+      "ordering",
+      "dessert"
+     ],
+     "path": "taiwan-street-food/shaved-ice.json",
+     "bytes": 21615,
+     "sha256": "56cbb9efabfae38ba1a1693e7e3385ea83a28e145cb80789162f34924f693f37",
+     "comic": {
+      "path": "taiwan-street-food/shaved-ice.comic",
+      "bytes": 8643280,
+      "sha256": "75066f6dccead5e644196081c82ec2cdadb514845a3021a3f27b29b0e897ece5"
+     }
+    },
+    {
+     "id": "bitter-tea",
+     "n": 3,
+     "name": "Bitter tea",
+     "han": "苦茶",
+     "py": "kǔchá",
+     "tags": [
+      "taiwan",
+      "food",
+      "ordering",
+      "drinks",
+      "health"
+     ],
+     "path": "taiwan-street-food/bitter-tea.json",
+     "bytes": 21936,
+     "sha256": "cdbed562813a8c2c8591e044d49eddad690b6b155652b18fcfae16634cfb7345",
+     "comic": {
+      "path": "taiwan-street-food/bitter-tea.comic",
+      "bytes": 6775852,
+      "sha256": "cad8922a95b02e8fc328b59bc0c21bc204ba125ab84ff9d05f8ea813a71f3cbc"
+     }
+    },
+    {
+     "id": "douhua",
+     "n": 4,
+     "name": "Douhua",
+     "han": "豆花",
+     "py": "dòuhuā",
+     "tags": [
+      "taiwan",
+      "food",
+      "ordering",
+      "dessert"
+     ],
+     "path": "taiwan-street-food/douhua.json",
+     "bytes": 22165,
+     "sha256": "b63f30dcf30b1dfe03ab32b06598486d7d78ac0685f783a87788663072e17e6f",
+     "comic": {
+      "path": "taiwan-street-food/douhua.comic",
+      "bytes": 10535000,
+      "sha256": "ee33ec38ff34f95152df361b02b3be8226836524816b314f23fbee1d8e4b980c"
+     }
+    },
+    {
+     "id": "savory-soy-milk",
+     "n": 5,
+     "name": "Savory soy milk",
+     "han": "鹹豆漿",
+     "py": "xián dòujiāng",
+     "tags": [
+      "taiwan",
+      "food",
+      "ordering",
+      "breakfast"
+     ],
+     "path": "taiwan-street-food/savory-soy-milk.json",
+     "bytes": 23701,
+     "sha256": "b8ad6ebdf3e877be70b8d0a38e98e59132e3a68db2fdab62f44ebfdf4ed0651b",
+     "comic": {
+      "path": "taiwan-street-food/savory-soy-milk.comic",
+      "bytes": 7334628,
+      "sha256": "68734d0c93d8a9ea2f1f3228e9384510e70342381a2221fee653350fcf80edc6"
+     }
+    },
+    {
+     "id": "oyster-pancake",
+     "n": 6,
+     "name": "Oyster pancake",
+     "han": "蚵仔煎",
+     "py": "kēzǎijiān",
+     "tags": [
+      "taiwan",
+      "food",
+      "ordering",
+      "night-market",
+      "seafood"
+     ],
+     "path": "taiwan-street-food/oyster-pancake.json",
+     "bytes": 22293,
+     "sha256": "36238a8cacd733f91d39d4e623296e27b4de3217fb0e4f3ae8735d4ca5fbce14",
+     "comic": {
+      "path": "taiwan-street-food/oyster-pancake.comic",
+      "bytes": 7579476,
+      "sha256": "85432fddd1d8c0d15aa9537e52a4abceb4da72a0b68e9f29f063b41068d13e7b"
+     }
+    },
+    {
+     "id": "beef-noodle-soup",
+     "n": 7,
+     "name": "Beef noodle soup",
+     "han": "牛肉麵",
+     "py": "niúròumiàn",
+     "tags": [
+      "taiwan",
+      "food",
+      "ordering",
+      "noodles"
+     ],
+     "path": "taiwan-street-food/beef-noodle-soup.json",
+     "bytes": 24614,
+     "sha256": "aaafb181ac0f5e0f703803c18a793e22abfbc94a15e401945e3054ac40a2d098",
+     "comic": {
+      "path": "taiwan-street-food/beef-noodle-soup.comic",
+      "bytes": 8437676,
+      "sha256": "efa5b9aa297a328caf581e5f2ffb2a30256a80a98d1d1ac09664d7326f376404"
+     }
+    },
+    {
+     "id": "phoenix-leg",
+     "n": 8,
+     "name": "Phoenix leg",
+     "han": "龍鳳腿",
+     "py": "lóngfèngtuǐ",
+     "tags": [
+      "taiwan",
+      "food",
+      "ordering",
+      "night-market",
+      "holidays"
+     ],
+     "path": "taiwan-street-food/phoenix-leg.json",
+     "bytes": 23822,
+     "sha256": "c17eb161c8d98365fafc3fd9977ff90a460cf64ce6853261c815101293e05f28",
+     "comic": {
+      "path": "taiwan-street-food/phoenix-leg.comic",
+      "bytes": 7280728,
+      "sha256": "e1ab806ef22a35d0b7c38a8cdcd7a25cb648da04950793c142c77e55b224d920"
+     }
+    },
+    {
+     "id": "zongzi",
+     "n": 9,
+     "name": "Zongzi",
+     "han": "粽子",
+     "py": "zòngzi",
+     "tags": [
+      "taiwan",
+      "food",
+      "ordering",
+      "holidays"
+     ],
+     "path": "taiwan-street-food/zongzi.json",
+     "bytes": 27177,
+     "sha256": "ca1c8a3ea1ecc92d24d5c9ab6490ea510698b8def5bdef97133dabfa5ca7618b",
+     "comic": {
+      "path": "taiwan-street-food/zongzi.comic",
+      "bytes": 8395392,
+      "sha256": "2931f0085950f6846e5aaac9f6c8dee74eef664628eaa79de0f1fe5ff303deb0"
+     }
+    },
+    {
+     "id": "dan-bing",
+     "n": 10,
+     "name": "Dan bing",
+     "han": "蛋餅",
+     "py": "dànbǐng",
+     "tags": [
+      "taiwan",
+      "food",
+      "ordering",
+      "breakfast"
+     ],
+     "path": "taiwan-street-food/dan-bing.json",
+     "bytes": 23436,
+     "sha256": "18bad2b079b7f5b762d656ea47642bad4ae9dc13e9b62cd9e3baf71653ed4e76",
+     "comic": {
+      "path": "taiwan-street-food/dan-bing.comic",
+      "bytes": 7320024,
+      "sha256": "369f609a535c2c2d1be1f016ae6d494e32b476a2754bc53483a37ac07074a290"
+     }
+    },
+    {
+     "id": "cong-you-bing",
+     "n": 11,
+     "name": "Cong you bing",
+     "han": "蔥油餅",
+     "py": "cōngyóubǐng",
+     "tags": [
+      "taiwan",
+      "food",
+      "ordering",
+      "night-market"
+     ],
+     "path": "taiwan-street-food/cong-you-bing.json",
+     "bytes": 24549,
+     "sha256": "f74fdb79bb71f0bf563b980a0383c5f40428b16267791ad0fa25b8420e58745c",
+     "comic": {
+      "path": "taiwan-street-food/cong-you-bing.comic",
+      "bytes": 7728836,
+      "sha256": "6ef3eca5a46baf410b898affa323c12e8d435630312c460a9b1401d487821a2f"
+     }
+    },
+    {
+     "id": "mini-convo-library",
+     "n": 12,
+     "name": "Mini-convo library",
+     "han": "",
+     "py": "",
+     "tags": [
+      "taiwan",
+      "ordering",
+      "everyday",
+      "paying",
+      "small-talk"
+     ],
+     "path": "taiwan-street-food/mini-convo-library.json",
+     "bytes": 37250,
+     "sha256": "b44625b8c1a09f47b2a95e4fa2ca3607cd024179fabdc96c973c77c5ea3bed3a",
+     "comic": {
+      "path": "taiwan-street-food/mini-convo-library.comic",
+      "bytes": 16101672,
+      "sha256": "b9255d359db0c48c6947d2e6142131977ddb1555ff8ec040ba35bea82890dd97"
+     }
+    },
+    {
+     "id": "steamed-stinky-tofu",
+     "n": 13,
+     "name": "Steamed stinky tofu",
+     "han": "清蒸臭豆腐",
+     "py": "qīngzhēng chòu dòufu",
+     "tags": [
+      "taiwan",
+      "food",
+      "ordering"
+     ],
+     "path": "taiwan-street-food/steamed-stinky-tofu.json",
+     "bytes": 5766,
+     "sha256": "1ee8b3de326a96e88044e4b1f6a56857362b1b2791f55869f65b6e0f290c3b83",
+     "comic": {
+      "path": "taiwan-street-food/steamed-stinky-tofu.comic",
+      "bytes": 7431492,
+      "sha256": "4d3a2ba27359b7afcb287aa2f9688db5bc42bd3b87aaca5e5627c4fefa32582f"
+     }
+    },
+    {
+     "id": "dim-sum",
+     "n": 14,
+     "name": "Dim sum",
+     "han": "港式飲茶",
+     "py": "gǎngshì yǐnchá",
+     "tags": [
+      "taiwan",
+      "food",
+      "ordering",
+      "restaurant",
+      "hong-kong"
+     ],
+     "path": "taiwan-street-food/dim-sum.json",
+     "bytes": 10672,
+     "sha256": "1c94507c1d9fdf317d62b16e5168afc9bb8615ba5779cb7056150dbd222a678c",
+     "comic": {
+      "path": "taiwan-street-food/dim-sum.comic",
+      "bytes": 13247084,
+      "sha256": "26fdea99061e7e6038c52e4a8834721a212b1601cb471c124c8ebbacb12dce47"
+     }
+    },
+    {
+     "id": "bubble-tea",
+     "n": 15,
+     "name": "Bubble tea",
+     "han": "珍珠奶茶",
+     "py": "zhēnzhū nǎichá",
+     "tags": [
+      "taiwan",
+      "ordering",
+      "drinks"
+     ],
+     "path": "taiwan-street-food/bubble-tea.json",
+     "bytes": 12797,
+     "sha256": "ebd3c01ac605293bc3eba69c5bd7eeccdf5ede0c2cfe382d341c3f6800769b6b",
+     "comic": {
+      "path": "taiwan-street-food/bubble-tea.comic",
+      "bytes": 11635264,
+      "sha256": "fe02c7fd2f15d260bc94151e0d1b2dfb1e4ba186f4668bf8b479ce6b53c47c17"
+     }
+    },
+    {
+     "id": "hong-kong-cafe",
+     "n": 16,
+     "name": "Hong Kong café",
+     "han": "港式咖啡廳",
+     "py": "gǎngshì kāfēitīng",
+     "tags": [
+      "taiwan",
+      "food",
+      "ordering",
+      "drinks",
+      "coffee",
+      "hong-kong"
+     ],
+     "path": "taiwan-street-food/hong-kong-cafe.json",
+     "bytes": 10516,
+     "sha256": "ea00bb4616f21c88db15a69cf9025afcef60dc9b9a3dd45c91aa3ae31bb1d40c",
+     "comic": {
+      "path": "taiwan-street-food/hong-kong-cafe.comic",
+      "bytes": 10788028,
+      "sha256": "f595f313f3ca739d177dc5c279cd58e9234c987e7db1bdef827cb159a35251ae"
+     }
+    }
+   ]
+  }
+ ]
+}
