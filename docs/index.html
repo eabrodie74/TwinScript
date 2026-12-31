@@ -3,130 +3,281 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>TwinScript for Mac</title>
-<meta name="description" content="Convert, read and learn Chinese on your Mac: both scripts, ten reading systems and a full Chinese–English dictionary.">
+<title>TwinScript: Chinese for your Mac</title>
+<meta name="description" content="Talk your way through a Taiwanese night market, look up any Chinese on your screen, and convert whole folders between Traditional and Simplified. A free Mac app.">
+<meta name="theme-color" content="#16131b">
 <link rel="icon" href="images/logo.png" media="(prefers-color-scheme: light)">
 <link rel="icon" href="images/logo-dark.png" media="(prefers-color-scheme: dark)">
 <meta property="og:type" content="website">
-<meta property="og:title" content="TwinScript for Mac">
-<meta property="og:description" content="Convert, read and learn Chinese on your Mac: both scripts, ten reading systems and a full Chinese–English dictionary. Free.">
+<meta property="og:title" content="TwinScript: Order the stinky tofu. In Chinese.">
+<meta property="og:description" content="Talk your way through a Taiwanese night market, look up any Chinese on your screen, and convert whole folders between Traditional and Simplified. A free Mac app.">
 <meta property="og:image" content="https://eabrodie74.github.io/TwinScript/images/social-card.png">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
-<meta property="og:image:alt" content="TwinScript: its logo, a red brushstroke chevron over a black one, beside the app's Home screen">
+<meta property="og:image:alt" content="A comic drawing of a night-market vendor asking, in Chinese, what you would like to eat">
 <meta property="og:url" content="https://eabrodie74.github.io/TwinScript/">
 <meta name="twitter:card" content="summary_large_image">
 <style>
-:root { --ink: #1d1d1f; --sub: #6e6e73; --bg: #fbfbfd; --card: #fff; --line: rgba(0,0,0,.08); --trad: #c0392b; --simp: #2b5fa8; --roman: #1f7a4d; }
-@media (prefers-color-scheme: dark) { :root { --ink: #f5f5f7; --sub: #a1a1a6; --bg: #111113; --card: #1c1c1f; --line: rgba(255,255,255,.1); --trad: #ff6b5a; --simp: #7aa7ff; --roman: #62d394; } }
+:root { --ink: #16131b; --cream: #fff8e9; --lantern: #cf3420; --night: #2b3457; --mint: #a9dfc6; --plum: #63263a; --paper: #ecdcb4; --yolk: #ffd34f;
+  --head: "Avenir Next", "Avenir", "Segoe UI", system-ui, sans-serif; --han: "PingFang TC", "Noto Sans TC", "Microsoft JhengHei", sans-serif; }
 * { box-sizing: border-box; }
-body { margin: 0; background: var(--bg); color: var(--ink); font: 17px/1.55 -apple-system, BlinkMacSystemFont, "PingFang TC", "Helvetica Neue", sans-serif; -webkit-font-smoothing: antialiased; }
-.wrap { max-width: 1080px; margin: 0 auto; padding: 0 20px; }
-header.wrap { text-align: center; padding: 72px 20px 40px; }
-header img.icon { width: 148px; height: 148px; }
-h1 { font-size: 52px; letter-spacing: -.02em; margin: 14px 0 6px; }
-.lead { color: var(--sub); font-size: 19px; max-width: 680px; margin: 14px auto 28px; }
-.btn { display: inline-block; background: #0071e3; color: #fff; text-decoration: none; font-weight: 600; padding: 13px 26px; border-radius: 980px; font-size: 17px; }
-.btn:hover { background: #0077ed; }
-.meta { color: var(--sub); font-size: 13px; margin-top: 12px; }
-.shot { width: 100%; border-radius: 12px; box-shadow: 0 20px 60px rgba(0,0,0,.22); display: block; margin: 0 auto; }
-.caption { font-size: 15px; margin-top: 18px; }
-section.wrap { padding: 80px 20px 0; }
-h2 { font-size: 32px; letter-spacing: -.01em; margin: 0 0 8px; text-align: center; }
-.sub { color: var(--sub); text-align: center; margin: 0 auto 28px; max-width: 640px; }
-.grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 14px; }
-.card { background: var(--card); border: 1px solid var(--line); border-radius: 16px; padding: 20px 22px; }
-.card h3 { margin: 0 0 6px; font-size: 18px; }
-.card p { margin: 0; color: var(--sub); font-size: 15px; }
-.two { display: grid; grid-template-columns: 1fr 1fr; gap: 18px; }
-.two img { width: 100%; border-radius: 12px; box-shadow: 0 10px 30px rgba(0,0,0,.2); }
-.steps { counter-reset: s; list-style: none; padding: 0; max-width: 720px; margin: 0 auto; }
-.steps li { counter-increment: s; background: var(--card); border: 1px solid var(--line); border-radius: 14px; padding: 16px 20px 16px 62px; margin-bottom: 10px; position: relative; }
-.steps li::before { content: counter(s); position: absolute; left: 20px; top: 15px; width: 28px; height: 28px; border-radius: 50%; background: #0071e3; color: #fff; font-weight: 700; text-align: center; line-height: 28px; font-size: 14px; }
-footer.wrap { color: var(--sub); font-size: 13px; text-align: center; padding: 72px 20px 40px; }
-footer a, .sub a { color: inherit; }
-@media (max-width: 720px) { h1 { font-size: 40px; } .two { grid-template-columns: 1fr; } header.wrap { padding-top: 48px; } section.wrap { padding-top: 56px; } }
+html { scroll-behavior: smooth; -webkit-text-size-adjust: 100%; }
+body { margin: 0; background: var(--ink); color: var(--ink); font: 500 18px/1.5 var(--head); -webkit-font-smoothing: antialiased; }
+img { display: block; max-width: 100%; height: auto; }
+a { color: inherit; }
+:focus-visible { outline: 4px solid var(--yolk); outline-offset: 3px; }
+.page { max-width: 1320px; margin: 0 auto; padding: 0 14px 14px; display: grid; gap: 14px; }
+nav { display: flex; align-items: center; justify-content: space-between; gap: 16px; padding: 14px 4px 0; color: var(--cream); }
+nav img { width: 172px; }
+nav div { display: flex; align-items: center; gap: 22px; font-weight: 600; font-size: 16px; }
+nav a { text-decoration: none; }
+nav a:hover { text-decoration: underline; text-underline-offset: 4px; }
+.row { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 14px; }
+.panel { border-radius: 6px; padding: clamp(26px, 4.4vw, 60px); position: relative; overflow: hidden; min-width: 0; }
+h1, h2, h3 { font-weight: 900; letter-spacing: -.03em; line-height: 1; margin: 0; text-wrap: balance; }
+h1 { font-size: clamp(46px, 5.9vw, 80px); }
+h2 { font-size: clamp(36px, 4.7vw, 66px); }
+h3 { font-size: clamp(27px, 2.9vw, 40px); line-height: 1.04; }
+p { margin: 18px 0 0; max-width: 33em; text-wrap: pretty; }
+.big { font-size: clamp(18px, 1.55vw, 22px); }
+.shot { width: 100%; border-radius: 1.4% / 2.1%; }
+[lang="zh-Hant"], [lang="zh-Hans"] { font-family: var(--han); }
+ruby rt { font: 600 .4em/1 var(--head); letter-spacing: 0; color: var(--lantern); }
+
+.hero { grid-template-columns: minmax(0, 6fr) minmax(0, 7fr); }
+.say { background: var(--lantern); color: var(--cream); display: flex; flex-direction: column; justify-content: center; }
+.say small { display: block; margin-top: 26px; font-size: 15px; font-weight: 600; }
+.stall { padding: 0; min-height: 620px; background: var(--night) url(images/vendor.webp) 24% 40% / cover; display: flex; flex-direction: column; justify-content: space-between; }
+.bubble { align-self: flex-start; margin: 26px 0 0 26px; background: #fff; border: 4px solid var(--ink); border-radius: 34px; padding: 14px 26px 16px; font-size: clamp(24px, 2.2vw, 31px); font-weight: 800; line-height: 1.72; text-align: center; position: relative; }
+.bubble::before, .bubble::after { content: ""; position: absolute; left: 78%; top: 100%; border: solid transparent; border-width: 38px 30px 0 0; transform: skewX(34deg); transform-origin: top; }
+.bubble::before { border-top-color: var(--ink); margin-top: 0; }
+.bubble::after { border-width: 26px 20px 0 0; border-top-color: #fff; margin: -4px 0 0 5px; }
+.bubble i { display: block; font: 500 16px/1.3 var(--head); color: #5a5563; margin-top: 4px; }
+.hear { all: unset; box-sizing: border-box; cursor: pointer; position: absolute; right: -20px; top: -20px; width: 48px; height: 48px; border-radius: 50%; background: var(--yolk); border: 4px solid var(--ink); display: grid; place-items: center; }
+.hear:hover { background: #fff; }
+.hear:focus-visible { outline: 4px solid var(--yolk); outline-offset: 3px; }
+.replies { display: flex; flex-wrap: wrap; gap: 14px; padding: 26px; justify-content: center; }
+.reply { background: #fff; color: var(--ink); border: 4px solid var(--ink); border-radius: 18px; padding: 8px 26px 12px; text-decoration: none; text-align: center; font-size: 27px; font-weight: 800; line-height: 1.7; transition: transform .15s, background .15s; }
+.reply b { display: block; font: 700 17px/1.2 var(--head); }
+.reply:hover { background: var(--yolk); transform: translateY(-3px); }
+.reply.go { background: var(--yolk); }
+.reply.go:hover { background: #fff; }
+
+.lessons { background: var(--night); color: var(--cream); padding-bottom: 0; }
+.top { display: grid; grid-template-columns: minmax(0, 7fr) minmax(0, 5fr); gap: 20px 48px; align-items: end; margin-bottom: clamp(26px, 3.4vw, 46px); }
+.top p { margin: 0; }
+.covers { list-style: none; display: flex; gap: 14px; margin: clamp(26px, 3.4vw, 46px) calc(-1 * clamp(26px, 4.4vw, 60px)) 0; padding: 0 clamp(26px, 4.4vw, 60px) 34px; overflow-x: auto; scroll-snap-type: x proximity; scrollbar-color: #7d88b8 transparent; }
+.covers li { flex: 0 0 268px; scroll-snap-align: center; font-size: 16px; line-height: 1.35; }
+.covers img { border-radius: 6px; margin-bottom: 10px; }
+.covers b { font-weight: 700; margin-right: 8px; }
+.covers span { color: #c3cbea; }
+
+.mint { background: var(--mint); } .plum { background: var(--plum); color: var(--cream); }
+.half { display: flex; flex-direction: column; justify-content: space-between; gap: 30px; padding: clamp(24px, 3vw, 42px); }
+.half .shot { border-radius: 6px; }
+.paper { background: var(--paper); }
+.side { display: grid; grid-template-columns: minmax(0, 5fr) minmax(0, 7fr); gap: clamp(28px, 4vw, 60px); align-items: center; }
+.side.flip { grid-template-columns: minmax(0, 7fr) minmax(0, 5fr); }
+.word { margin-top: 34px; }
+.word output { display: block; font-size: 25px; font-weight: 700; color: #a32614; min-height: 1.5em; }
+.word strong { display: block; font-size: clamp(70px, 8vw, 116px); line-height: 1.12; font-weight: 700; }
+.pick { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 16px; }
+.pick button { font: 700 15px/1 var(--head); color: var(--ink); background: transparent; border: 2.5px solid var(--ink); border-radius: 99px; padding: 10px 15px; cursor: pointer; }
+.pick button:hover { background: #fff6; }
+.pick button[aria-pressed=true] { background: var(--ink); color: var(--paper); }
+kbd { font: 700 .92em var(--head); background: var(--ink); color: var(--cream); border-radius: 6px; padding: 2px 8px; white-space: nowrap; }
+.cream { background: var(--cream); }
+.yolk { background: var(--yolk); }
+.fa { display: grid; gap: 14px; }
+.fa div { display: flex; align-items: center; justify-content: space-between; gap: 10px; background: var(--cream); border: 4px solid var(--ink); border-radius: 18px; padding: 12px clamp(14px, 2.4vw, 32px); font-size: clamp(34px, 5vw, 68px); font-weight: 700; line-height: 1.25; }
+.fa em { font-style: normal; color: var(--lantern); }
+.fa svg { width: .7em; flex: none; }
+.kinds { list-style: none; padding: 0; margin: 30px 0 0; display: flex; flex-wrap: wrap; gap: 4px 20px; font-weight: 700; font-size: clamp(18px, 1.7vw, 23px); }
+.friends { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 10px 4px; }
+.friends img { width: 100%; }
+.dark { background: #37304a; color: var(--cream); }
+.mine { background: var(--mint); }
+.end { background: var(--lantern); color: var(--cream); text-align: center; padding-block: clamp(50px, 7vw, 100px); }
+.end p { margin-inline: auto; }
+.end .replies { padding: 34px 0 0; }
+.end small { display: block; margin-top: 24px; font-size: 15px; font-weight: 600; }
+.calm { background: var(--cream); display: grid; grid-template-columns: minmax(0, 5fr) minmax(0, 7fr); gap: 20px 48px; align-items: center; }
+.calm p { margin: 0; }
+footer { color: #b9b3c4; font-size: 15px; display: flex; flex-wrap: wrap; justify-content: space-between; gap: 8px 24px; padding: 14px 4px 18px; }
+footer a { margin-right: 18px; }
+@media (max-width: 900px) {
+  .hero, .row, .top, .side, .side.flip, .calm { grid-template-columns: minmax(0, 1fr); }
+  .side.flip > :first-child { order: 2; }
+  .stall { min-height: 640px; }
+  .bubble { margin: 26px 0 0 16px; padding: 6px 18px 10px; font-size: 23px; line-height: 1.65; }
+  .replies { padding: 18px 12px; gap: 10px; }
+  .reply { padding: 6px 16px 10px; font-size: 22px; } .reply b { font-size: 16px; }
+  .covers li { flex-basis: 230px; }
+  nav .more { display: none; }
+}
+@media (max-width: 600px) { .stall { background: #913634 url(images/vendor.webp) 42% 100% / auto 82% no-repeat; } }
+@media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } .reply { transition: none; } }
 </style>
 </head>
 <body>
-<header class="wrap">
-  <picture><source srcset="images/logo-dark.png" media="(prefers-color-scheme: dark)"><img class="icon" src="images/logo.png" alt=""></picture>
-  <h1>TwinScript</h1>
-  <p class="lead">Convert, read and learn Chinese on your Mac, in both scripts and ten reading systems, with a full Chinese–English dictionary: for documents, file names, music, web pages and everything you copy.</p>
-  <a class="btn" href="https://github.com/eabrodie74/TwinScript/releases/latest">Download for Mac</a>
-  <div class="meta">Free · macOS 14 or later · Apple silicon · signed and notarized by Apple</div>
+<div class="page">
+<nav>
+  <a href="#top"><img src="images/wordmark-dark.png" width="614" height="160" alt="TwinScript"></a>
+  <div><a class="more" href="#lessons">Lessons</a><a class="more" href="#dictionary">Dictionary</a><a class="more" href="#convert">Convert</a><a href="https://github.com/eabrodie74/TwinScript/releases/latest">Download</a></div>
+</nav>
+
+<main class="page" style="padding:0" id="top">
+<header class="row hero">
+  <div class="panel say">
+    <h1>Order the stinky tofu. In Chinese.</h1>
+    <p class="big">Talk your way through a Taiwanese night market. Look up any word on your screen. Convert whole folders between Traditional and Simplified. All in one free Mac app.</p>
+    <small>Free. For Apple silicon Macs with macOS 14 or later.</small>
+  </div>
+  <div class="panel stall" role="group" aria-label="A night-market vendor asks what you would like to eat">
+    <div class="bubble"><span lang="zh-Hant" translate="no"><ruby>你<rt>nǐ</rt></ruby><ruby>好<rt>hǎo</rt></ruby>！<br><ruby>想<rt>xiǎng</rt></ruby><ruby>吃<rt>chī</rt></ruby><ruby>什<rt>shén</rt></ruby><ruby>麼<rt>me</rt></ruby>？</span><i>Hello! What would you like to eat?</i>
+      <button class="hear" type="button" aria-label="Hear her say it"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#16131b" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 9.5v5h3.5L12 18.5v-13L7.5 9.5z" fill="#16131b"/><path d="M15.5 9a4.5 4.5 0 0 1 0 6M18.3 6.5a8 8 0 0 1 0 11"/></svg></button>
+    </div>
+    <div class="replies">
+      <a class="reply go" href="https://github.com/eabrodie74/TwinScript/releases/latest"><span lang="zh-Hant" translate="no"><ruby>我<rt>wǒ</rt></ruby><ruby>要<rt>yào</rt></ruby><ruby>下<rt>xià</rt></ruby><ruby>載<rt>zài</rt></ruby>！</span><b>Download it!</b></a>
+      <a class="reply" href="#lessons"><span lang="zh-Hant" translate="no"><ruby>有<rt>yǒu</rt></ruby><ruby>什<rt>shén</rt></ruby><ruby>麼<rt>me</rt></ruby>？</span><b>What do you have?</b></a>
+    </div>
+  </div>
 </header>
 
-<div class="wrap"><img class="shot" src="images/home-screen.png" alt="TwinScript Home"></div>
-<p class="sub caption wrap">Home: one box for anything you type, paste or drop, here a sentence with its readings, its translation and its words, kept as a chat. <b>⌘K</b> goes to any page, runs any action or looks up a word; <b>⌃⌥⌘K</b> opens it over any app.</p>
+<section class="panel lessons" id="lessons">
+  <div class="top">
+    <h2>Sixteen comics. Not one textbook.</h2>
+    <p class="big">Every lesson talks to you, out loud, in Taiwanese Mandarin. Pick what to say back and see where it goes. Click any word to hear it, look it up or keep it.</p>
+  </div>
+  <img class="shot" src="images/lesson.webp" width="1600" height="1067" alt="A lesson in TwinScript: the vendor holds up two plates and asks whether you want a large or a small, with three replies to choose from and a transcript alongside">
+  <ul class="covers" tabindex="0" aria-label="The 16 lessons">
+      <li><img src="images/lessons/stinky-tofu.webp" width="640" height="256" loading="lazy" alt=""><b>Fried stinky tofu</b><span lang="zh-Hant" translate="no">炸臭豆腐</span></li>
+      <li><img src="images/lessons/shaved-ice.webp" width="640" height="256" loading="lazy" alt=""><b>Shaved ice</b><span lang="zh-Hant" translate="no">剉冰</span></li>
+      <li><img src="images/lessons/bitter-tea.webp" width="640" height="256" loading="lazy" alt=""><b>Bitter tea</b><span lang="zh-Hant" translate="no">苦茶</span></li>
+      <li><img src="images/lessons/douhua.webp" width="640" height="256" loading="lazy" alt=""><b>Douhua</b><span lang="zh-Hant" translate="no">豆花</span></li>
+      <li><img src="images/lessons/savory-soy-milk.webp" width="640" height="256" loading="lazy" alt=""><b>Savory soy milk</b><span lang="zh-Hant" translate="no">鹹豆漿</span></li>
+      <li><img src="images/lessons/oyster-pancake.webp" width="640" height="256" loading="lazy" alt=""><b>Oyster pancake</b><span lang="zh-Hant" translate="no">蚵仔煎</span></li>
+      <li><img src="images/lessons/beef-noodle-soup.webp" width="640" height="256" loading="lazy" alt=""><b>Beef noodle soup</b><span lang="zh-Hant" translate="no">牛肉麵</span></li>
+      <li><img src="images/lessons/phoenix-leg.webp" width="640" height="256" loading="lazy" alt=""><b>Phoenix leg</b><span lang="zh-Hant" translate="no">龍鳳腿</span></li>
+      <li><img src="images/lessons/zongzi.webp" width="640" height="256" loading="lazy" alt=""><b>Zongzi</b><span lang="zh-Hant" translate="no">粽子</span></li>
+      <li><img src="images/lessons/dan-bing.webp" width="640" height="256" loading="lazy" alt=""><b>Dan bing</b><span lang="zh-Hant" translate="no">蛋餅</span></li>
+      <li><img src="images/lessons/cong-you-bing.webp" width="640" height="256" loading="lazy" alt=""><b>Cong you bing</b><span lang="zh-Hant" translate="no">蔥油餅</span></li>
+      <li><img src="images/lessons/mini-convo-library.webp" width="640" height="256" loading="lazy" alt=""><b>Mini-convo library</b></li>
+      <li><img src="images/lessons/steamed-stinky-tofu.webp" width="640" height="256" loading="lazy" alt=""><b>Steamed stinky tofu</b><span lang="zh-Hant" translate="no">清蒸臭豆腐</span></li>
+      <li><img src="images/lessons/dim-sum.webp" width="640" height="256" loading="lazy" alt=""><b>Dim sum</b><span lang="zh-Hant" translate="no">港式飲茶</span></li>
+      <li><img src="images/lessons/bubble-tea.webp" width="640" height="256" loading="lazy" alt=""><b>Bubble tea</b><span lang="zh-Hant" translate="no">珍珠奶茶</span></li>
+      <li><img src="images/lessons/hong-kong-cafe.webp" width="640" height="256" loading="lazy" alt=""><b>Hong Kong café</b><span lang="zh-Hant" translate="no">港式咖啡廳</span></li>
+  </ul>
+</section>
 
-<section class="wrap">
-  <h2>Convert anything with Chinese in it</h2>
-  <p class="sub">Words, not just characters: <span translate="no">头发</span> becomes <span translate="no">頭髮</span> and <span translate="no">发展</span> becomes <span translate="no">發展</span>, in Taiwan or Hong Kong style.</p>
-  <div class="grid">
-    <div class="card"><h3>Documents</h3><p>Word, Excel, PowerPoint, OpenDocument, EPUB, RTF and PDF keep their formatting. Text in any old encoding is read automatically.</p></div>
-    <div class="card"><h3>File and folder names</h3><p>Preview every new name. ⌘Z undoes a rename, and renaming back from Pinyin gives the characters back.</p></div>
-    <div class="card"><h3>Music</h3><p>MP3, M4A, FLAC, APE and Ogg tags and lyrics, your Apple Music library, pinyin sort names, and lyrics from six sources that play along with the song.</p></div>
-    <div class="card"><h3>Pictures and scans</h3><p>Text in images and scanned PDFs is read on your Mac and saved as converted text.</p></div>
-    <div class="card"><h3>Ten reading systems</h3><p>Pinyin, Zhuyin, Tongyong, Wade-Giles, Jyutping, Yale, Sidney Lau, Tâi-lô, POJ and Hakka Pinyin, above, below or beside the characters.</p></div>
-    <div class="card"><h3>Everywhere</h3><p>Finder's right-click menu, keyboard shortcuts, automatic clipboard conversion, watch folders, and sync between your Macs.</p></div>
+<section class="row">
+  <div class="panel mint half">
+    <div><h3>45 drinks. Tick away.</h3><p>Order bubble tea off a tablet menu, then settle the big questions: size, sugar, ice, toppings.</p></div>
+    <img class="shot" src="images/menu.webp" width="1300" height="1038" loading="lazy" alt="The bubble tea lesson: a tablet menu of drinks with two ticked">
+  </div>
+  <div class="panel plum half">
+    <div><h3>Dim sum for two?</h3><p>Choose a tea, fill the table from 30 dishes, and learn the finger tap that says thank you.</p></div>
+    <img class="shot" src="images/teahouse.webp" width="1300" height="1073" loading="lazy" alt="The dim sum lesson: the hostess asks what tea you would like">
   </div>
 </section>
 
-<section class="wrap">
-  <h2>Learn as you read</h2>
-  <p class="sub">An offline dictionary with readings in Mandarin, Cantonese, Taiwanese and Hakka, stroke order and example sentences, and a reader with the reading over every word, for any text, web page or EPUB book.</p>
-  <div class="two">
-    <img src="images/dictionary-page.png" alt="Dictionary">
-    <img src="images/reader-page.png" alt="Reader with readings over every word">
+<section class="panel paper side" id="dictionary">
+  <div>
+    <h2>See it. Get it.</h2>
+    <p class="big">Select Chinese in any app and press <kbd>⌃⌥⌘D</kbd>. Stuck inside a photo or a video? Press <kbd>⌃⌥⌘L</kbd> and drag over it.</p>
+    <div class="word">
+      <output id="read" for="pick">xué xí</output>
+      <strong lang="zh-Hant" translate="no">學習</strong>
+      <div class="pick" id="pick" role="group" aria-label="Show the reading in">
+        <button type="button" aria-pressed="true" data-r="xué xí">Mandarin</button><button type="button" aria-pressed="false" data-r="ㄒㄩㄝˊ ㄒㄧˊ">Zhuyin</button><button type="button" aria-pressed="false" data-r="hok6 zaap6">Cantonese</button><button type="button" aria-pressed="false" data-r="ha̍k-si̍p">Taiwanese</button><button type="button" aria-pressed="false" data-r="hog xib">Hakka</button>
+      </div>
+      <p>To learn; to study. Now in four languages.</p>
+    </div>
   </div>
-  <div class="grid" style="margin-top:18px">
-    <div class="card"><h3>Look up anywhere</h3><p>Select Chinese in any app and press ⌃⌥⌘D, or press ⌃⌥⌘L and drag over it anywhere on screen, even in pictures and videos.</p></div>
-    <div class="card"><h3>The Dictionary as a book</h3><p>Turn its pages, keep bookmarks and notes, and see how each character is built from its parts.</p></div>
-    <div class="card"><h3>Study List</h3><p>Flashcards with spaced repetition, stroke-by-stroke writing practice, drills for listening, pinyin, Jyutping and tones, speaking practice tone by tone (beta), a round of this week's mistakes, and a Progress page.</p></div>
-    <div class="card"><h3>Lessons</h3><p>Comics you talk to: order food in Taiwan from 16 vendors and cafés, in spoken Taiwanese Mandarin, and choose what to say.</p></div>
-    <div class="card"><h3>Notebooks</h3><p>Markdown pages formatted as you type, on lined, grid or Cornell paper in a tint of each notebook's colour, with words linked to the Dictionary.</p></div>
+  <img class="shot" src="images/dictionary.webp" width="1600" height="1067" loading="lazy" alt="The Dictionary’s page for 學習, with its readings in four languages, its meanings and stroke order">
+</section>
+
+<section class="row">
+  <div class="panel dark half">
+    <div><h3>A dictionary you can leaf through.</h3><p>More than 125,000 entries on aged paper. Turn the pages, leave bookmarks, get lost.</p></div>
+    <img class="shot" src="images/book.webp" width="1300" height="841" loading="lazy" alt="The Dictionary as an open book on aged paper, with letter tabs down the side">
   </div>
-</section>
-
-<section class="wrap">
-  <h2>In English, <span translate="no">繁體中文</span> or <span translate="no">简体中文</span></h2>
-  <p class="sub">The whole app, including Help, comes in three languages. Choose one in Settings › General.</p>
-  <img class="shot" src="images/study-page-traditional.png" alt="Study List, with the interface in Traditional Chinese">
-</section>
-
-<section class="wrap">
-  <h2>638 Chinese font families</h2>
-  <p class="sub">Sans and serif, kai, calligraphy and seal script, handwriting, display and pixel fonts, many in every weight, each with its licence. Download them for every app on your Mac in Settings › Fonts, with favourites, collections and side-by-side comparing.</p>
-  <img class="shot" src="images/fonts-page.png" alt="Settings › Fonts, showing calligraphy fonts">
-</section>
-
-<section class="wrap">
-  <h2>On the web, too</h2>
-  <p class="sub">Extensions for Safari and Chrome (also Brave, Edge, Arc and Vivaldi), working through TwinScript on your Mac.</p>
-  <div class="grid">
-    <div class="card"><h3>Convert pages</h3><p>To Traditional or Simplified, with or without the reading over every word.</p></div>
-    <div class="card"><h3>Meanings on hover</h3><p>Show the reading and meaning only when you point at a word, and underline words by learner level.</p></div>
-    <div class="card"><h3>Save words</h3><p>⌥-click a word to open it in TwinScript, or add it to your Study List.</p></div>
+  <div class="panel cream half">
+    <div><h3>Read anything, with help.</h3><p>Paste a story, a web page or a whole e-book. Every word gets its reading on top and its meaning when you point.</p></div>
+    <img class="shot" src="images/reader.webp" width="1104" height="968" loading="lazy" alt="The Reader, with pinyin over every word of a short story about a night market">
   </div>
 </section>
 
-<section class="wrap">
-  <h2>Install</h2>
-  <ol class="steps">
-    <li>Download <b>TwinScript-1.0.pkg</b> from the <a href="https://github.com/eabrodie74/TwinScript/releases/latest">latest release</a>.</li>
-    <li>Open it and follow the installer. Under Customize you can untick the optional fonts for rare characters.</li>
-    <li>Open TwinScript from Applications. The welcome tour shows you around.</li>
-    <li>Optional: get the Dictionary's extras in Settings › Plugins, and set up the browser extension (see the <a href="https://github.com/eabrodie74/TwinScript#chrome-and-safari">guide</a>).</li>
-  </ol>
+<section class="panel yolk side flip" id="convert">
+  <div class="fa" translate="no">
+    <div><span lang="zh-Hans">头<em>发</em></span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" role="img" aria-label="becomes"><path d="M3 12h18M14 5l7 7-7 7"/></svg><span lang="zh-Hant">頭<em>髮</em></span></div>
+    <div><span lang="zh-Hans"><em>发</em>展</span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" role="img" aria-label="becomes"><path d="M3 12h18M14 5l7 7-7 7"/></svg><span lang="zh-Hant"><em>發</em>展</span></div>
+  </div>
+  <div>
+    <h2>Same character. Different word. Handled.</h2>
+    <p class="big">TwinScript converts whole words, not just characters, and your formatting stays put. Drop in a file or a folder of thousands.</p>
+    <ul class="kinds"><li>Word</li><li>Excel</li><li>PowerPoint</li><li>PDF</li><li>EPUB</li><li>Subtitles</li><li>Scans</li><li>File names</li><li>Song tags</li><li>Lyrics</li><li>Web pages</li><li>Your clipboard</li></ul>
+  </div>
 </section>
 
-<footer class="wrap">
-  Everything runs on your Mac. No accounts, no tracking.<br>
-  <a href="https://github.com/eabrodie74/TwinScript#readme">Documentation</a> ·
-  <a href="https://github.com/eabrodie74/TwinScript/blob/main/THIRD-PARTY-NOTICES.md">Credits and licenses</a> ·
-  <a href="https://github.com/eabrodie74/TwinScript/issues">Report a problem</a><br><br>
-  © 2026 Evan Brodie
+<section class="row">
+  <div class="panel plum half">
+    <div><h3>Make it stick.</h3><p>Star a word anywhere. TwinScript brings it back just before you forget it, with flashcards, writing, listening, tones and speaking (beta).</p></div>
+    <img class="shot" src="images/study.webp" width="1300" height="960" loading="lazy" alt="The Study List: 12 words due for review and seven kinds of practice">
+  </div>
+  <div class="panel mint half">
+    <div><h3>Take better notes.</h3><p>Lined, grid or Cornell paper, 32 templates, and Chinese that looks right on the page.</p></div>
+    <img class="shot" src="images/notebook.webp" width="1300" height="1040" loading="lazy" alt="A notebook page on lined paper with a dialogue in Chinese, pinyin and English">
+  </div>
+</section>
+
+<section class="row">
+  <div class="panel cream half">
+    <div><h3>Dress it up.</h3><p>Ink paintings from The Met. Light or dark. 638 Chinese font families, from brush to pixel. The whole app in English, <span lang="zh-Hant" translate="no">繁體中文</span> or <span lang="zh-Hans" translate="no">简体中文</span>.</p></div>
+    <img class="shot" src="images/home.webp" width="1600" height="1000" loading="lazy" alt="TwinScript’s Home in light mode, over a painting of bamboo">
+  </div>
+  <div class="panel dark half">
+    <div><h3>Bring a friend.</h3><p>Pick a companion to keep you company. They wave, dance, nap, and now and then eat the furniture.</p></div>
+    <div class="friends">
+      <img src="images/friends/bao.webp" width="200" height="205" loading="lazy" alt="Bao">
+      <img src="images/friends/boba.webp" width="200" height="205" loading="lazy" alt="Boba">
+      <img src="images/friends/deng.webp" width="200" height="205" loading="lazy" alt="Lantern">
+      <img src="images/friends/mian.webp" width="200" height="205" loading="lazy" alt="Beef noodles">
+      <img src="images/friends/siumai.webp" width="200" height="205" loading="lazy" alt="Siu mai">
+      <img src="images/friends/dantat.webp" width="200" height="205" loading="lazy" alt="Egg tart">
+      <img src="images/friends/onigiri.webp" width="200" height="205" loading="lazy" alt="Rice ball">
+      <img src="images/friends/doufu.webp" width="200" height="205" loading="lazy" alt="Stinky tofu">
+      <img src="images/friends/hargow.webp" width="200" height="205" loading="lazy" alt="Har gow">
+      <img src="images/friends/fantuan.webp" width="200" height="205" loading="lazy" alt="Fan tuan">
+      <img src="images/friends/lobak.webp" width="200" height="205" loading="lazy" alt="Turnip cake">
+      <img src="images/friends/jindeui.webp" width="200" height="205" loading="lazy" alt="Sesame ball">
+    </div>
+  </div>
+</section>
+
+<section class="panel calm">
+  <h2>No account.<br>No ads.<br>No tracking.</h2>
+  <p class="big">Your documents never leave your Mac. The one exception is yours to make: connect Claude, ChatGPT or Gemini, and the text you ask it to translate goes there.</p>
+</section>
+
+<section class="panel end">
+  <h2>Hungry yet?</h2>
+  <p class="big">Download it, open the installer, and add your first lesson. She’s waiting.</p>
+  <div class="replies"><a class="reply go" href="https://github.com/eabrodie74/TwinScript/releases/latest"><span lang="zh-Hant" translate="no"><ruby>我<rt>wǒ</rt></ruby><ruby>要<rt>yào</rt></ruby><ruby>下<rt>xià</rt></ruby><ruby>載<rt>zài</rt></ruby>！</span><b>Download for Mac</b></a></div>
+  <small>Free. Notarized by Apple. macOS 14 or later, Apple silicon. The dictionary and lessons download inside the app.</small>
+</section>
+</main>
+
+<footer>
+  <div><a href="https://github.com/eabrodie74/TwinScript#readme">Guide</a><a href="https://github.com/eabrodie74/TwinScript/blob/main/CHANGELOG.md">What’s new</a><a href="https://github.com/eabrodie74/TwinScript/issues">Report a problem</a><a href="https://github.com/eabrodie74/TwinScript/blob/main/THIRD-PARTY-NOTICES.md">Credits</a></div>
+  <div>© 2026 Evan Brodie</div>
 </footer>
+</div>
+<script>
+const voice = new Audio("images/hello.m4a"); voice.preload = "none";
+document.querySelector(".hear").onclick = () => { voice.currentTime = 0; voice.play(); };
+const pick = document.getElementById("pick"), read = document.getElementById("read");
+pick.onclick = e => { const b = e.target.closest("button"); if (!b) return; for (const x of pick.children) x.setAttribute("aria-pressed", x === b); read.textContent = b.dataset.r; };
+</script>
 </body>
 </html>
