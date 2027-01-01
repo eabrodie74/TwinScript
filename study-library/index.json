@@ -146,11 +146,11 @@
      ],
      "path": "taiwan-street-food/shaved-ice.json",
      "bytes": 29802,
-     "sha256": "dba9c28b5d494fa08e30697d2fac7c7918b444c309294b9766f734cb942f3ab4",
+     "sha256": "ec7e715bfdae0ac6cba3c7d0d731a31cd91104b9ab72cfab8fd9fc98263d4124",
      "comic": {
       "path": "taiwan-street-food/shaved-ice.comic",
-      "bytes": 18980564,
-      "sha256": "3635ff88d3c4d14dd69d706aebc18b8335c99be83efb8a7499af7c8985c32301"
+      "bytes": 18984388,
+      "sha256": "874be67527cd80ce1f91dc20a05763a91c3bb1ea96ed4c9ed95f1874ad7b073f"
      }
     },
     {
@@ -363,8 +363,8 @@
      "sha256": "b44625b8c1a09f47b2a95e4fa2ca3607cd024179fabdc96c973c77c5ea3bed3a",
      "comic": {
       "path": "taiwan-street-food/mini-convo-library.comic",
-      "bytes": 13594276,
-      "sha256": "ab183cb70e8f2b35f3cd2beb179652e8babf010f4099e68d8d4ac7eb60fddcc0"
+      "bytes": 13608536,
+      "sha256": "9c22ec68ce00d73e80219844b00e1082faa1eb80f1107f9ea0d8531d99a7eb76"
      }
     },
     {
@@ -402,11 +402,11 @@
      ],
      "path": "taiwan-street-food/dim-sum.json",
      "bytes": 18792,
-     "sha256": "c7ba6625df0437dae31103fbe85d618a97e2ab7fe0b756ef91203fd6c4cd2d75",
+     "sha256": "b6bcb06009e773b169c5eb4089405cabd112691dde7e1311887cd91cd9cae4ae",
      "comic": {
       "path": "taiwan-street-food/dim-sum.comic",
-      "bytes": 43166244,
-      "sha256": "0612617eae32a4363e792e881f0c64e472dc1fee57996fba33c59ad61304b10c"
+      "bytes": 43165332,
+      "sha256": "e272f6e9859e74e1ec9538634de49db92415ac59cf7fae7990de0a3cebba71d7"
      }
     },
     {
@@ -422,11 +422,11 @@
      ],
      "path": "taiwan-street-food/bubble-tea.json",
      "bytes": 12797,
-     "sha256": "ebd3c01ac605293bc3eba69c5bd7eeccdf5ede0c2cfe382d341c3f6800769b6b",
+     "sha256": "cd59115b6833af0dea1a51cf4b00e8b31fd124cbb1b92fe2abdb35ca06d558ae",
      "comic": {
       "path": "taiwan-street-food/bubble-tea.comic",
-      "bytes": 11523628,
-      "sha256": "0a7442f1f048d996e42e4d914af16827e346cd8914f460f5f228dc9648949b31"
+      "bytes": 11523460,
+      "sha256": "439d48093b7ca592794351d36062b0c2e238054cfb216cd8b6898769de9538ff"
      }
     },
     {
@@ -448,8 +448,8 @@
      "sha256": "ea00bb4616f21c88db15a69cf9025afcef60dc9b9a3dd45c91aa3ae31bb1d40c",
      "comic": {
       "path": "taiwan-street-food/hong-kong-cafe.comic",
-      "bytes": 10660068,
-      "sha256": "7ba79d8d89e4eb7187dc52cb62e3deeec722103f1e19d33f8e43d9e3d3bf5983"
+      "bytes": 10670160,
+      "sha256": "50c6309e0fe6d205bd0d2143c26e77e2b6b50dc3d9df82691a9a93c8e2613035"
      }
     }
    ]
