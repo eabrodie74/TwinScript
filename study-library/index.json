@@ -128,8 +128,8 @@
      "sha256": "4e4fd0cc80f7bf1fac2c91076081ced7b06c596e442be00388389ffa43df0d6c",
      "comic": {
       "path": "taiwan-street-food/stinky-tofu.comic",
-      "bytes": 7993252,
-      "sha256": "346bf1359d63321eb48f836f7128e49533be26549befe9f66d5788eeb041b4c4"
+      "bytes": 7993360,
+      "sha256": "04389b76a21515c59d337daf1795a4b999c718d5750fcb4279ea96bbdaf70ade"
      }
     },
     {
@@ -278,8 +278,8 @@
      "sha256": "c17eb161c8d98365fafc3fd9977ff90a460cf64ce6853261c815101293e05f28",
      "comic": {
       "path": "taiwan-street-food/phoenix-leg.comic",
-      "bytes": 6743840,
-      "sha256": "dfa8a2ae859bdc17c1db2c6d0a6addc075f76bf467ee3ed1ef310a74fcd9e2e7"
+      "bytes": 6746152,
+      "sha256": "3ba674ee92990b5e353aab8fdee5b40704406bcae4c42879ecc9e7ecaf6ce77b"
      }
     },
     {
@@ -405,8 +405,8 @@
      "sha256": "c7ba6625df0437dae31103fbe85d618a97e2ab7fe0b756ef91203fd6c4cd2d75",
      "comic": {
       "path": "taiwan-street-food/dim-sum.comic",
-      "bytes": 40397060,
-      "sha256": "258639fa12da429ddce2a48f95587fa2a25a8828a756eebbc45fa6d898c95879"
+      "bytes": 41641624,
+      "sha256": "acb86701f71c4d7bf82541bbd024399eb21ce5700080fed70aee88a7a4938914"
      }
     },
     {
@@ -448,8 +448,8 @@
      "sha256": "ea00bb4616f21c88db15a69cf9025afcef60dc9b9a3dd45c91aa3ae31bb1d40c",
      "comic": {
       "path": "taiwan-street-food/hong-kong-cafe.comic",
-      "bytes": 10698128,
-      "sha256": "6c3b565c59c699b991273d449d962990b234db3a071b081d6acf535c91944d25"
+      "bytes": 10702944,
+      "sha256": "82316945c31af3f23c2726cccf5d1563addc34595c2fd3b86f642e036c4aa97a"
      }
     }
    ]
