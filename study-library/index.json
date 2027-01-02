@@ -405,13 +405,13 @@
      "sha256": "b6bcb06009e773b169c5eb4089405cabd112691dde7e1311887cd91cd9cae4ae",
      "comic": {
       "path": "taiwan-street-food/dim-sum.comic",
-      "bytes": 43395940,
-      "sha256": "9f2058c89d6e5741da6975c678b270ad2008035923b4afdfb6e426ffcd4875ec"
+      "bytes": 44426236,
+      "sha256": "033bde0fc4b8922a33ee7fa3b5fcfeaa8a01067086dee2931c212f902ce8bf77"
      },
      "player": {
       "path": "taiwan-street-food/dim-sum.player",
-      "bytes": 37320,
-      "sha256": "ccd809a00361a441d1d2ecf7bac27ec524dec94cef1fbd31f9e7ac79cc852fa5",
+      "bytes": 34784,
+      "sha256": "8ff3b70cbdfa0401bd17ec6129b61b715c694f9ea720f285a5b329861477b1e9",
       "needs": 1
      }
     },
