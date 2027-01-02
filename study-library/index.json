@@ -407,6 +407,12 @@
       "path": "taiwan-street-food/dim-sum.comic",
       "bytes": 43395940,
       "sha256": "9f2058c89d6e5741da6975c678b270ad2008035923b4afdfb6e426ffcd4875ec"
+     },
+     "player": {
+      "path": "taiwan-street-food/dim-sum.player",
+      "bytes": 37320,
+      "sha256": "ccd809a00361a441d1d2ecf7bac27ec524dec94cef1fbd31f9e7ac79cc852fa5",
+      "needs": 1
      }
     },
     {
